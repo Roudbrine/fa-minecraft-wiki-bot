@@ -15,13 +15,21 @@ from google import genai
 from google.genai import errors as genai_errors
 from google.genai import types as genai_types
 
-from .config import DEFAULT_EN_US_PATH, DEFAULT_FA_IR_PATH, DEFAULT_GLOSSARY_PATH
+from .config import (
+    DEFAULT_EN_US_PATH,
+    DEFAULT_FA_IR_PATH,
+    DEFAULT_GEMINI_MODEL,
+    DEFAULT_GLOSSARY_PATH,
+    SERIES_4_FALLBACK_MODELS,
+)
 from .fetcher import find_blocked_domain_hits, strip_blocked_links
+from .qa_gate import BANNED_BOILERPLATE_PATTERNS, _count_nospace_chars, extract_pure_text
 from .ref_manager import find_tokens
 
 _H2_SPLIT_RE = re.compile(r"(?m)^(?===[^=\n].*?==\s*$)")
 _H3_SPLIT_RE = re.compile(r"(?m)^(?====[^=\n].*?===\s*$)")
 _H2_LINE_RE = re.compile(r"(?m)^==[^=\n].*?==\s*$")
+_H2_CAPTURE_RE = re.compile(r"^==\s*([^=\n]+?)\s*==\s*$")
 _ALL_HEADINGS_RE = re.compile(r"(?m)^={2,6}[^=\n].*?={2,6}\s*$")
 _CODE_FENCE_RE = re.compile(r"^\s*```[a-zA-Z0-9_-]*\s*\n|\n\s*```\s*$")
 _INTERWIKI_LINE_RE = re.compile(r"(?m)^\[\[(?!en:)(?:[a-z]{2,3}|simple|zh-[a-z]+):[^\]]+\]\]\s*\n?")
@@ -31,6 +39,37 @@ _FILE_LINK_NAME_RE = re.compile(
     re.I,
 )
 _GALLERY_BLOCK_RE = re.compile(r"<gallery\b[^>]*>(.*?)</gallery>", re.S | re.I)
+
+_STANDARD_BYPASS_H2: dict[str, str] = {
+    "sounds": "صداها",
+    "videos": "ویدیوها",
+    "issues": "مشکلات",
+    "see also": "جستارهای وابسته",
+    "references": "منابع",
+    "notes": "یادداشت‌ها",
+    "external links": "پیوند به بیرون",
+}
+_PROSE_TEMPLATE_PREFIXES = (
+    "soundtable",
+    "soundline",
+    "historytable",
+    "historyline",
+    "infobox",
+    "crafting",
+    "id table",
+    "achievements",
+    "advancements",
+    "load advancements",
+    "load achievements",
+    "for",
+    "about",
+    "main",
+    "distinguish",
+)
+_HTML_WRAPPER_TAG_RE = re.compile(r"</?(?:div|span|center|references|br|hr)\b[^>]*>", re.I)
+_SIMPLE_WIKILINK_RE = re.compile(r"\[\[(?!(?:Category|رده|File|Image|پرونده)\s*:)[^\]|\n]+\]\]", re.I)
+_BARE_EXT_LINK_RE = re.compile(r"\[https?://[^\s\]]+\]")
+_DEFAULT_BATCH_MAX_CHARS = 7500
 
 SYSTEM_INSTRUCTION = """You are an expert Persian (Farsi) Minecraft Wiki editor and encyclopedic technical writer.
 Your job is to write a complete, natural, fluent Persian MediaWiki article section based on the provided English MediaWiki source section, complying strictly with CC BY-SA attribution and independent-prose standards.
@@ -88,6 +127,86 @@ class ArticleWriteResult:
     persian_wikitext: str
     sections: list[SectionResult] = field(default_factory=list)
     api_calls: int = 0
+    bypassed_sections: int = 0
+    batched_calls: int = 0
+    used_batching: bool = False
+
+
+def _strip_balanced_templates(body: str) -> tuple[str, bool]:
+    """Strip balanced {{...}} calls when they contain no prose/description templates; return (stripped, ok)."""
+    out: list[str] = []
+    i = 0
+    n = len(body)
+    while i < n:
+        if body[i : i + 2] == "{{":
+            depth = 1
+            j = i + 2
+            while j < n - 1 and depth > 0:
+                if body[j : j + 2] == "{{":
+                    depth += 1
+                    j += 2
+                elif body[j : j + 2] == "}}":
+                    depth -= 1
+                    j += 2
+                else:
+                    j += 1
+            if depth != 0:
+                return body, False
+            tpl_inner = body[i + 2 : j - 2].strip()
+            tpl_name = re.sub(r"\s+", " ", tpl_inner.split("|", 1)[0].strip().lower())
+            if tpl_name == "sound table" or any(tpl_name == p or tpl_name.startswith(p + " ") for p in _PROSE_TEMPLATE_PREFIXES):
+                return body, False
+            if re.search(r"\|\s*(?:description|caption|note|text|title|quote)\s*=", tpl_inner, re.I):
+                return body, False
+            # Reject nested multi-word English prose values inside template arguments.
+            if "|" in tpl_inner:
+                args_part = tpl_inner.split("|", 1)[1]
+                if re.search(r"[a-zA-Z]{2,}(?:\s+[a-zA-Z]{2,}){3,}", args_part):
+                    return body, False
+            out.append(" ")
+            i = j
+        else:
+            out.append(body[i])
+            i += 1
+    return "".join(out), True
+
+
+def try_bypass_template_section(section_text: str) -> str | None:
+    """Bypass strictly template-only/simple-link boilerplate sections without calling Gemini."""
+    lines = section_text.strip().splitlines()
+    if len(lines) < 2:
+        return None
+    m_h2 = _H2_CAPTURE_RE.match(lines[0].strip())
+    if not m_h2:
+        return None
+    heading_key = m_h2.group(1).strip().lower()
+    fa_heading = _STANDARD_BYPASS_H2.get(heading_key)
+    if not fa_heading:
+        return None
+
+    # Never bypass sections containing subheadings, refs, media/galleries, categories, or prose.
+    if len(_ALL_HEADINGS_RE.findall(section_text)) != 1:
+        return None
+    body = "\n".join(lines[1:]).strip()
+    if not body:
+        return None
+    if find_tokens(body) or re.search(r"<ref\b|<gallery\b|\[\[(?:File|Image|پرونده|Category|رده)\s*:", body, re.I):
+        return None
+
+    check = re.sub(r"<!--.*?-->", " ", body, flags=re.S)
+    check, ok = _strip_balanced_templates(check)
+    if not ok:
+        return None
+    check = _HTML_WRAPPER_TAG_RE.sub(" ", check)
+    check = _SIMPLE_WIKILINK_RE.sub(" ", check)
+    check = _BARE_EXT_LINK_RE.sub(" ", check)
+    # Remove bullet markers, whitespace, and simple punctuation; fail if any word/letter remains.
+    check = re.sub(r"[\s*\-:;,.!?()\[\]{}|/'\"=]+", "", check)
+    if check:
+        return None
+
+    clean_body = strip_blocked_links(body)
+    return f"== {fa_heading} ==\n{clean_body}".strip()
 
 
 def split_into_sections(wikitext: str, max_section_chars: int = 13_000) -> list[str]:
@@ -314,24 +433,14 @@ class GeminiSectionWriter:
     def __init__(
         self,
         api_key: str,
-        model: str = "gemini-3.5-flash-lite",
+        model: str = DEFAULT_GEMINI_MODEL,
         delay_seconds: float = 6.0,
         max_retries: int = 5,
         glossary_path: Path = DEFAULT_GLOSSARY_PATH,
         fa_ir_path: Path = DEFAULT_FA_IR_PATH,
         en_us_path: Path = DEFAULT_EN_US_PATH,
-        request_timeout_ms: int = 90_000,
-        fallback_models: tuple[str, ...] = (
-            "gemini-3.1-flash-lite",
-            "gemini-3.5-flash-lite",
-            "gemini-3.7-flash",
-            "gemini-3.8-flash",
-            "gemini-3.6-flash",
-            "gemini-3.5-flash",
-            "gemini-4-helium",
-            "gemini-4-hydrogen",
-            "gemini-helium",
-        ),
+        request_timeout_ms: int = 120_000,
+        fallback_models: tuple[str, ...] = SERIES_4_FALLBACK_MODELS,
     ) -> None:
         if not api_key:
             raise ValueError("GEMINI_API_KEY is missing. Set it in .env at the project root.")
@@ -534,66 +643,225 @@ class GeminiSectionWriter:
             f"--- SOURCE SECTION START ---\n{section_text}\n--- SOURCE SECTION END ---"
         )
 
+    def _write_chunk(
+        self,
+        source_title: str,
+        fa_title: str,
+        chunk_index: int,
+        total_chunks: int,
+        chunk_text: str,
+        expected_tokens: list[str],
+        verbose: bool,
+    ) -> tuple[str, int, list[str]]:
+        prompt = self._build_section_prompt(
+            source_title=source_title,
+            fa_title=fa_title,
+            section_index=chunk_index,
+            total_sections=total_chunks,
+            section_text=chunk_text,
+            expected_tokens=expected_tokens,
+        )
+        out_chunk = self._call_model(prompt)
+        attempts = 1
+        issues: list[str] = []
+
+        for repair_try in range(2):
+            issues = self._validate_section(chunk_text, out_chunk, expected_tokens)
+            if not issues:
+                break
+            attempts += 1
+            if verbose:
+                print(f"    [Section repair {repair_try + 1}] {'; '.join(issues)}", flush=True)
+            repair_prompt = (
+                f"{prompt}\n\n"
+                f"Your previous draft had these validation errors that MUST be fixed:\n"
+                + "\n".join(f"- {iss}" for iss in issues)
+                + f"\n\nPrevious draft:\n{out_chunk}\n\n"
+                f"Return ONLY the corrected raw MediaWiki wikitext for this section."
+            )
+            out_chunk = self._call_model(repair_prompt)
+
+        return strip_blocked_links(out_chunk), attempts, issues
+
+    @staticmethod
+    def _batch_qa_issues(batch_src: str, batch_out: str) -> list[str]:
+        issues: list[str] = []
+        en_chars = _count_nospace_chars(extract_pure_text(batch_src))
+        fa_chars = _count_nospace_chars(extract_pure_text(batch_out))
+        if en_chars > 80 and (fa_chars / en_chars) < 0.65:
+            issues.append(f"Batched length ratio {(fa_chars / en_chars) * 100:.1f}% < 65.0%")
+        bp = [lbl for lbl, pat in BANNED_BOILERPLATE_PATTERNS if pat.search(batch_out)]
+        if bp:
+            issues.append(f"Boilerplate detected: {', '.join(bp)}")
+        return issues
+
+    def plan_section_requests(
+        self,
+        masked_english_wikitext: str,
+        enable_batching: bool = True,
+        max_batch_chars: int = _DEFAULT_BATCH_MAX_CHARS,
+    ) -> list[dict[str, Any]]:
+        """Build ordered execution plan showing bypassed sections and batched LLM groups."""
+        sections = split_into_sections(masked_english_wikitext)
+        items: list[dict[str, Any]] = []
+        idx = 0
+        while idx < len(sections):
+            bypassed = try_bypass_template_section(sections[idx])
+            if bypassed is not None:
+                items.append({"kind": "bypass", "sections": [sections[idx]], "output": bypassed})
+                idx += 1
+                continue
+
+            if not enable_batching:
+                items.append({"kind": "llm", "sections": [sections[idx]]})
+                idx += 1
+                continue
+
+            group = [sections[idx]]
+            group_chars = len(sections[idx])
+            j = idx + 1
+            while j < len(sections):
+                if try_bypass_template_section(sections[j]) is not None:
+                    break
+                candidate = sections[j]
+                if group_chars + 2 + len(candidate) > max_batch_chars:
+                    break
+                group.append(candidate)
+                group_chars += 2 + len(candidate)
+                j += 1
+            items.append({"kind": "llm", "sections": group})
+            idx = j
+        return items
+
     def write_article(
         self,
         source_title: str,
         fa_title: str,
         masked_english_wikitext: str,
         verbose: bool = True,
+        enable_batching: bool = True,
+        max_batch_chars: int = _DEFAULT_BATCH_MAX_CHARS,
     ) -> ArticleWriteResult:
-        """Split masked article by level-2 headings and write each section via Gemini."""
-        sections = split_into_sections(masked_english_wikitext)
+        """Write article using strict template bypass + cautious section batching with single fallback."""
+        plan = self.plan_section_requests(
+            masked_english_wikitext,
+            enable_batching=enable_batching,
+            max_batch_chars=max_batch_chars,
+        )
         results: list[SectionResult] = []
         self.api_calls = 0
+        bypassed_count = 0
+        batched_calls = 0
+        used_batching = False
+        sec_counter = 0
 
-        for idx, sec in enumerate(sections):
-            first_line = sec.splitlines()[0].strip() if sec.splitlines() else "<lead>"
-            expected_tokens = find_tokens(sec)
+        llm_units = [p for p in plan if p["kind"] == "llm"]
+        llm_pos = 0
+
+        for unit in plan:
+            group: list[str] = unit["sections"]
+            if unit["kind"] == "bypass":
+                bypassed_count += 1
+                src = group[0]
+                first_line = src.splitlines()[0].strip() if src.splitlines() else "<bypass>"
+                if verbose:
+                    print(f"  [Bypass] {first_line[:60]} (chars={len(src)} -> 0 API calls)", flush=True)
+                results.append(
+                    SectionResult(
+                        index=sec_counter,
+                        heading=first_line,
+                        english_wikitext=src,
+                        persian_wikitext=unit["output"],
+                        expected_tokens=[],
+                        attempts=0,
+                    )
+                )
+                sec_counter += 1
+                continue
+
+            llm_pos += 1
+            if len(group) == 1:
+                sec = group[0]
+                first_line = sec.splitlines()[0].strip() if sec.splitlines() else "<lead>"
+                expected_tokens = find_tokens(sec)
+                if verbose:
+                    print(
+                        f"  [Writer {llm_pos}/{len(llm_units)}] {first_line[:60]} (chars={len(sec)}, refs={len(expected_tokens)})",
+                        flush=True,
+                    )
+                out_sec, attempts, _ = self._write_chunk(
+                    source_title, fa_title, llm_pos - 1, len(llm_units), sec, expected_tokens, verbose
+                )
+                results.append(
+                    SectionResult(
+                        index=sec_counter,
+                        heading=first_line,
+                        english_wikitext=sec,
+                        persian_wikitext=out_sec,
+                        expected_tokens=expected_tokens,
+                        attempts=attempts,
+                    )
+                )
+                sec_counter += 1
+                continue
+
+            # Merged batch (<= 7500 chars)
+            used_batching = True
+            batch_src = "\n\n".join(group)
+            batch_tokens = find_tokens(batch_src)
+            first_line = group[0].splitlines()[0].strip() if group[0].splitlines() else "<batch>"
             if verbose:
                 print(
-                    f"  [Writer {idx + 1}/{len(sections)}] {first_line[:60]} (chars={len(sec)}, refs={len(expected_tokens)})",
+                    f"  [BatchWriter {llm_pos}/{len(llm_units)}] {len(group)} sections ({first_line[:40]}..., chars={len(batch_src)}, refs={len(batch_tokens)})",
                     flush=True,
                 )
-
-            prompt = self._build_section_prompt(
-                source_title=source_title,
-                fa_title=fa_title,
-                section_index=idx,
-                total_sections=len(sections),
-                section_text=sec,
-                expected_tokens=expected_tokens,
+            out_batch, attempts, issues = self._write_chunk(
+                source_title, fa_title, llm_pos - 1, len(llm_units), batch_src, batch_tokens, verbose
             )
+            if not issues:
+                issues = self._batch_qa_issues(batch_src, out_batch)
 
-            out_sec = self._call_model(prompt)
-            attempts = 1
-
-            for repair_try in range(2):
-                issues = self._validate_section(sec, out_sec, expected_tokens)
-                if not issues:
-                    break
-                attempts += 1
+            if not issues:
+                batched_calls += 1
+                results.append(
+                    SectionResult(
+                        index=sec_counter,
+                        heading=f"{first_line} (+{len(group) - 1} merged)",
+                        english_wikitext=batch_src,
+                        persian_wikitext=out_batch,
+                        expected_tokens=batch_tokens,
+                        attempts=attempts,
+                    )
+                )
+                sec_counter += len(group)
+            else:
                 if verbose:
-                    print(f"    [Section repair {repair_try + 1}] {'; '.join(issues)}", flush=True)
-                repair_prompt = (
-                    f"{prompt}\n\n"
-                    f"Your previous draft had these validation errors that MUST be fixed:\n"
-                    + "\n".join(f"- {iss}" for iss in issues)
-                    + f"\n\nPrevious draft:\n{out_sec}\n\n"
-                    f"Return ONLY the corrected raw MediaWiki wikitext for this section."
-                )
-                out_sec = self._call_model(repair_prompt)
-
-            out_sec = strip_blocked_links(out_sec)
-            results.append(
-                SectionResult(
-                    index=idx,
-                    heading=first_line,
-                    english_wikitext=sec,
-                    persian_wikitext=out_sec,
-                    expected_tokens=expected_tokens,
-                    attempts=attempts,
-                )
-            )
+                    print(
+                        f"    [Batch fallback] {'; '.join(issues)} -> retrying {len(group)} sections individually",
+                        flush=True,
+                    )
+                for sub_i, sec in enumerate(group, 1):
+                    s_first = sec.splitlines()[0].strip() if sec.splitlines() else "<lead>"
+                    s_toks = find_tokens(sec)
+                    if verbose:
+                        print(
+                            f"    [Fallback {sub_i}/{len(group)}] {s_first[:55]} (chars={len(sec)}, refs={len(s_toks)})",
+                            flush=True,
+                        )
+                    s_out, s_att, _ = self._write_chunk(
+                        source_title, fa_title, sub_i - 1, len(group), sec, s_toks, verbose
+                    )
+                    results.append(
+                        SectionResult(
+                            index=sec_counter,
+                            heading=s_first,
+                            english_wikitext=sec,
+                            persian_wikitext=s_out,
+                            expected_tokens=s_toks,
+                            attempts=s_att,
+                        )
+                    )
+                    sec_counter += 1
 
         combined = "\n\n".join(r.persian_wikitext.strip() for r in results).strip() + "\n"
         combined = _INTERWIKI_LINE_RE.sub("", combined).strip() + "\n"
@@ -607,4 +875,7 @@ class GeminiSectionWriter:
             persian_wikitext=combined,
             sections=results,
             api_calls=self.api_calls,
+            bypassed_sections=bypassed_count,
+            batched_calls=batched_calls,
+            used_batching=used_batching,
         )

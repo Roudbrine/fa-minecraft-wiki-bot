@@ -128,6 +128,38 @@ def run_single_page(
         qa_report.failures.append(f"Unknown __REF_XXX__ tokens emitted by model: {unknown_tokens}")
         qa_report.passed = False
 
+    if not qa_report.passed and write_result.used_batching:
+        print(
+            f"  [QA Gate batched fallback] Batched draft failed ({'; '.join(qa_report.failures)}); "
+            f"re-running single-section mode...",
+            flush=True,
+        )
+        write_result = active_writer.write_article(
+            source_title=fetched.canonical_title,
+            fa_title=fa_title,
+            masked_english_wikitext=masked_clean_en,
+            verbose=True,
+            enable_batching=False,
+        )
+        restored_fa, missing_tokens, unknown_tokens = restore_references(
+            write_result.persian_wikitext,
+            locked.ref_map,
+        )
+        restored_fa = strip_blocked_links(restored_fa)
+        mapped_res = map_templates(restored_fa)
+        final_fa, qa_report = run_qa_gate(
+            en_wikitext=fetched.wikitext,
+            fa_wikitext=mapped_res.wikitext,
+            expected_ref_map=locked.ref_map,
+            raw_en_refs_count=locked.total_found,
+            removed_blocked_refs_count=len(locked.removed_refs),
+        )
+        if missing_tokens:
+            qa_report.warnings.append(f"Restore pass reported missing tokens: {missing_tokens}")
+        if unknown_tokens:
+            qa_report.failures.append(f"Unknown __REF_XXX__ tokens emitted by model: {unknown_tokens}")
+            qa_report.passed = False
+
     resolved_out = output_path or (cfg.project_root / f"out_{fetched.canonical_title.lower().replace(' ', '_')}.wikitext")
     resolved_out.parent.mkdir(parents=True, exist_ok=True)
     resolved_out.write_text(final_fa, encoding="utf-8")

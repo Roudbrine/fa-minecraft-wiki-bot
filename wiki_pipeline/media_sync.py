@@ -13,6 +13,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -155,8 +156,8 @@ def find_missing_files_on_wiki(client: Any, filenames: list[str]) -> tuple[list[
         return [], []
 
     present_keys: set[str] = set()
-    for i in range(0, len(filenames), 40):
-        chunk = filenames[i : i + 40]
+    for i in range(0, len(filenames), 50):
+        chunk = filenames[i : i + 50]
         titles = "|".join(f"File:{f}" for f in chunk)
         resp = client.request(
             {
@@ -525,6 +526,22 @@ def upload_file_to_wiki(
     raise RuntimeError(f"Upload failed after retries for {filename}")
 
 
+def _fetch_media_payload(
+    fname: str,
+    source_apis: tuple[str, ...],
+) -> tuple[str, bytes | None, str | None, str | None]:
+    """Thread worker: resolve source URL and download raw bytes."""
+    resolved = _query_source_image_url(fname, source_apis=source_apis)
+    if not resolved:
+        return fname, None, None, "Not found on English source wikis"
+    src_url, src_api = resolved
+    try:
+        raw = _download_bytes(src_url)
+        return fname, raw, src_api, None
+    except Exception as exc:
+        return fname, None, src_api, str(exc)
+
+
 def sync_article_media(
     client: Any,
     fa_title: str,
@@ -533,6 +550,7 @@ def sync_article_media(
     upload_delay_sec: float = 0.8,
     include_parse_check: bool = True,
     verbose: bool = True,
+    download_workers: int = 4,
 ) -> MediaSyncReport:
     """Ensure all media files referenced directly or via templates exist on the target FA wiki."""
     combined: dict[str, str] = {}
@@ -558,30 +576,42 @@ def sync_article_media(
         )
 
     shared_token = client.refresh_csrf_token() if missing else None
-    for idx, fname in enumerate(missing, 1):
-        resolved = _query_source_image_url(fname, source_apis=source_apis)
-        if not resolved:
-            report.failed[fname] = "Not found on English source wikis"
-            if verbose:
-                print(f"    [Media {idx}/{len(missing)}] MISSING SRC: {fname}", flush=True)
-            continue
+    total_missing = len(missing)
+    processed = 0
+    chunk_size = 16
 
-        src_url, src_api = resolved
-        try:
-            binary = _download_bytes(src_url)
-            status = upload_file_to_wiki(client, fname, binary, csrf_token=shared_token)
-            report.uploaded.append(fname)
-            if verbose:
-                print(
-                    f"    [Media {idx}/{len(missing)}] UPLOADED: {fname} ({len(binary)} bytes from {src_api}) -> {status}",
-                    flush=True,
-                )
-        except Exception as exc:
-            report.failed[fname] = str(exc)
-            if verbose:
-                print(f"    [Media {idx}/{len(missing)}] FAILED: {fname} -> {exc}", flush=True)
+    for start in range(0, total_missing, chunk_size):
+        batch_names = missing[start : start + chunk_size]
+        with ThreadPoolExecutor(max_workers=max(1, download_workers)) as pool:
+            fetched_batch = list(pool.map(lambda fn: _fetch_media_payload(fn, source_apis), batch_names))
 
-        if idx < len(missing) and upload_delay_sec > 0:
-            time.sleep(upload_delay_sec)
+        for fname, binary, src_api, dl_err in fetched_batch:
+            processed += 1
+            if dl_err or binary is None:
+                if dl_err == "Not found on English source wikis":
+                    report.failed[fname] = dl_err
+                    if verbose:
+                        print(f"    [Media {processed}/{total_missing}] MISSING SRC: {fname}", flush=True)
+                else:
+                    report.failed[fname] = dl_err or "Download failed"
+                    if verbose:
+                        print(f"    [Media {processed}/{total_missing}] FAILED: {fname} -> {dl_err}", flush=True)
+                continue
+
+            try:
+                status = upload_file_to_wiki(client, fname, binary, csrf_token=shared_token)
+                report.uploaded.append(fname)
+                if verbose:
+                    print(
+                        f"    [Media {processed}/{total_missing}] UPLOADED: {fname} ({len(binary)} bytes from {src_api}) -> {status}",
+                        flush=True,
+                    )
+            except Exception as exc:
+                report.failed[fname] = str(exc)
+                if verbose:
+                    print(f"    [Media {processed}/{total_missing}] FAILED: {fname} -> {exc}", flush=True)
+
+            if processed < total_missing and upload_delay_sec > 0:
+                time.sleep(upload_delay_sec)
 
     return report

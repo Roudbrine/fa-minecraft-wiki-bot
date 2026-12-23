@@ -2,14 +2,14 @@ name: Daily FA Minecraft Wiki Sync
 
 on:
   schedule:
-    # Run once daily at 09:00 UTC (after Pacific Midnight Gemini free-tier quota reset)
-    - cron: '0 9 * * *'
+    # Run twice daily at 09:00 and 21:00 UTC
+    - cron: '0 9,21 * * *'
   workflow_dispatch:
     inputs:
       limit:
         description: 'Maximum pages to process in this run'
         required: false
-        default: '25'
+        default: '60'
       delay:
         description: 'Seconds between Gemini API requests'
         required: false
@@ -17,7 +17,7 @@ on:
       model:
         description: 'Primary Gemini model ID'
         required: false
-        default: 'gemini-3.5-flash-lite'
+        default: 'gemini-4-helium'
       retry_qa_failed:
         description: 'Retry qa_failed pages alongside pending pages'
         required: false
@@ -63,10 +63,10 @@ jobs:
             RETRY_FLAG="--retry-qa-failed"
           fi
           python -u -m wiki_pipeline.batch \
-            --limit "${{ github.event.inputs.limit || '25' }}" \
+            --limit "${{ github.event.inputs.limit || '60' }}" \
             --delay "${{ github.event.inputs.delay || '6.0' }}" \
             --publish-delay 1.5 \
-            --model "${{ github.event.inputs.model || 'gemini-3.5-flash-lite' }}" \
+            --model "${{ github.event.inputs.model || 'gemini-4-helium' }}" \
             $RETRY_FLAG
 
       - name: Commit and push SQLite state database
