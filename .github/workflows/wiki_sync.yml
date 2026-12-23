@@ -1,0 +1,84 @@
+name: Daily FA Minecraft Wiki Sync
+
+on:
+  schedule:
+    # Run once daily at 09:00 UTC (after Pacific Midnight Gemini free-tier quota reset)
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Maximum pages to process in this run'
+        required: false
+        default: '25'
+      delay:
+        description: 'Seconds between Gemini API requests'
+        required: false
+        default: '6.0'
+      model:
+        description: 'Primary Gemini model ID'
+        required: false
+        default: 'gemini-3.5-flash-lite'
+      retry_qa_failed:
+        description: 'Retry qa_failed pages alongside pending pages'
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fa-wiki-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run wiki_pipeline batch
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          WIKI_BOT_USERNAME: ${{ secrets.FANDOM_BOT_USERNAME || secrets.WIKI_BOT_USERNAME }}
+          WIKI_BOT_PASSWORD: ${{ secrets.FANDOM_BOT_PASSWORD || secrets.WIKI_BOT_PASSWORD }}
+          WIKI_TARGET_API: ${{ secrets.WIKI_TARGET_API }}
+        run: |
+          RETRY_FLAG=""
+          if [ "${{ github.event.inputs.retry_qa_failed }}" != "false" ]; then
+            RETRY_FLAG="--retry-qa-failed"
+          fi
+          python -u -m wiki_pipeline.batch \
+            --limit "${{ github.event.inputs.limit || '25' }}" \
+            --delay "${{ github.event.inputs.delay || '6.0' }}" \
+            --publish-delay 1.5 \
+            --model "${{ github.event.inputs.model || 'gemini-3.5-flash-lite' }}" \
+            $RETRY_FLAG
+
+      - name: Commit and push SQLite state database
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- wiki_pipeline_state.db; then
+            git add wiki_pipeline_state.db
+            git commit -m "chore: update wiki_pipeline_state.db [skip ci]"
+            git pull --rebase origin "${{ github.ref_name }}"
+            git push
+          else
+            echo "No changes in wiki_pipeline_state.db to commit."
+          fi

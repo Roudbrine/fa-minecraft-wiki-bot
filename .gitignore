@@ -1,0 +1,27 @@
+# Secrets and local credentials (never commit)
+.env
+.env.*
+credentials.json
+*credentials*.json
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Pipeline temporary outputs, logs, and scratch artifacts
+wiki_pipeline_outputs/
+*.log
+*.tmp
+*.bak
+*.wikitext
+test_*.wikitext
+out_*.wikitext
+progress.json

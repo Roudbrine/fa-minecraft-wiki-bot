@@ -1,0 +1,4250 @@
+[
+  {
+    "row": 267,
+    "en": "Dark Oak Button",
+    "fa": "دکمه بلوط تیره",
+    "id": "minecraft:dark_oak_button"
+  },
+  {
+    "row": 268,
+    "en": "Dark Oak Door",
+    "fa": "درب بلوط تیره",
+    "id": "minecraft:dark_oak_door"
+  },
+  {
+    "row": 269,
+    "en": "Dark Oak Fence",
+    "fa": "نرده بلوط تیره",
+    "id": "minecraft:dark_oak_fence"
+  },
+  {
+    "row": 270,
+    "en": "Dark Oak Fence Gate",
+    "fa": "درب نرده بلوط تیره",
+    "id": "minecraft:dark_oak_fence_gate"
+  },
+  {
+    "row": 271,
+    "en": "Dark Oak Hanging Sign",
+    "fa": "تابلو آویزان چوب بلوط تیره",
+    "id": "minecraft:dark_oak_hanging_sign"
+  },
+  {
+    "row": 272,
+    "en": "Dark Oak Leaves",
+    "fa": "برگ بلوط تیره",
+    "id": "minecraft:dark_oak_leaves"
+  },
+  {
+    "row": 273,
+    "en": "Dark Oak Log",
+    "fa": "تنه درخت بلوط تیره",
+    "id": "minecraft:dark_oak_log"
+  },
+  {
+    "row": 274,
+    "en": "Dark Oak Planks",
+    "fa": "الوار بلوط تیره",
+    "id": "minecraft:dark_oak_planks"
+  },
+  {
+    "row": 275,
+    "en": "Dark Oak Pressure Plate",
+    "fa": "صفحه فشاری بلوط تیره",
+    "id": "minecraft:dark_oak_pressure_plate"
+  },
+  {
+    "row": 276,
+    "en": "Dark Oak Sapling",
+    "fa": "نهال بلوط تیره",
+    "id": "minecraft:dark_oak_sapling"
+  },
+  {
+    "row": 277,
+    "en": "Dark Oak Shelf",
+    "fa": "قفسه کتاب بلوط تیره",
+    "id": "minecraft:dark_oak_shelf"
+  },
+  {
+    "row": 278,
+    "en": "Dark Oak Sign",
+    "fa": "تابلو چوب بلوط سیاه",
+    "id": "minecraft:dark_oak_sign"
+  },
+  {
+    "row": 279,
+    "en": "Dark Oak Slab",
+    "fa": "تخته بلوط تیره",
+    "id": "minecraft:dark_oak_slab"
+  },
+  {
+    "row": 280,
+    "en": "Dark Oak Stairs",
+    "fa": "پله بلوط تیره",
+    "id": "minecraft:dark_oak_stairs"
+  },
+  {
+    "row": 281,
+    "en": "Dark Oak Trapdoor",
+    "fa": "دریچه‌ی بلوط تیره",
+    "id": "minecraft:dark_oak_trapdoor"
+  },
+  {
+    "row": 282,
+    "en": "Dark Oak Wood",
+    "fa": "چوب بلوط تیره",
+    "id": "minecraft:dark_oak_wood"
+  },
+  {
+    "row": 283,
+    "en": "Dark Prismarine",
+    "fa": "منشور دریایی تیره",
+    "id": "minecraft:dark_prismarine"
+  },
+  {
+    "row": 284,
+    "en": "Dark Prismarine Slab",
+    "fa": "تخته منشور دریایی تیره",
+    "id": "minecraft:dark_prismarine_slab"
+  },
+  {
+    "row": 285,
+    "en": "Dark Prismarine Stairs",
+    "fa": "پله منشور دریایی تیره",
+    "id": "minecraft:dark_prismarine_stairs"
+  },
+  {
+    "row": 286,
+    "en": "Daylight Detector",
+    "fa": "سنسور نور",
+    "id": "minecraft:daylight_detector"
+  },
+  {
+    "row": 287,
+    "en": "Dead Brain Coral",
+    "fa": "مرجان مغزی مرده",
+    "id": "minecraft:dead_brain_coral"
+  },
+  {
+    "row": 288,
+    "en": "Dead Brain Coral Block",
+    "fa": "بلوک مرجان مغزی مرده",
+    "id": "minecraft:dead_brain_coral_block"
+  },
+  {
+    "row": 289,
+    "en": "Dead Brain Coral Fan",
+    "fa": "مرجان مغزی مرده",
+    "id": "minecraft:dead_brain_coral_fan"
+  },
+  {
+    "row": 290,
+    "en": "Dead Bubble Coral",
+    "fa": "حباب مرجانی مرده",
+    "id": "minecraft:dead_bubble_coral"
+  },
+  {
+    "row": 291,
+    "en": "Dead Bubble Coral Block",
+    "fa": "بلوک مرجان حبابی مرده",
+    "id": "minecraft:dead_bubble_coral_block"
+  },
+  {
+    "row": 292,
+    "en": "Dead Bubble Coral Fan",
+    "fa": "مرجان حبابی مرده",
+    "id": "minecraft:dead_bubble_coral_fan"
+  },
+  {
+    "row": 293,
+    "en": "Dead Bush",
+    "fa": "بته خشک",
+    "id": "minecraft:dead_bush"
+  },
+  {
+    "row": 294,
+    "en": "Dead Fire Coral",
+    "fa": "مرجان آتشین مرده",
+    "id": "minecraft:dead_fire_coral"
+  },
+  {
+    "row": 295,
+    "en": "Dead Fire Coral Block",
+    "fa": "بلوک مرجان آتشین مرده",
+    "id": "minecraft:dead_fire_coral_block"
+  },
+  {
+    "row": 296,
+    "en": "Dead Fire Coral Fan",
+    "fa": "مرجان آتشین مرده",
+    "id": "minecraft:dead_fire_coral_fan"
+  },
+  {
+    "row": 297,
+    "en": "Dead Horn Coral",
+    "fa": "مرجان شاخی مرده",
+    "id": "minecraft:dead_horn_coral"
+  },
+  {
+    "row": 298,
+    "en": "Dead Horn Coral Block",
+    "fa": "بلوک مرجان شاخکی مرده",
+    "id": "minecraft:dead_horn_coral_block"
+  },
+  {
+    "row": 299,
+    "en": "Dead Horn Coral Fan",
+    "fa": "مرجان شاخکی مرده",
+    "id": "minecraft:dead_horn_coral_fan"
+  },
+  {
+    "row": 300,
+    "en": "Dead Tube Coral",
+    "fa": "مرجان لوله‌ای مرده",
+    "id": "minecraft:dead_tube_coral"
+  },
+  {
+    "row": 301,
+    "en": "Dead Tube Coral Block",
+    "fa": "بلوک مرجان لوله‌ای مرده",
+    "id": "minecraft:dead_tube_coral_block"
+  },
+  {
+    "row": 302,
+    "en": "Dead Tube Coral Fan",
+    "fa": "مرجان لوله ای مرده",
+    "id": "minecraft:dead_tube_coral_fan"
+  },
+  {
+    "row": 303,
+    "en": "Decorated Pot",
+    "fa": "کوزه تزئينی",
+    "id": "minecraft:decorated_pot"
+  },
+  {
+    "row": 304,
+    "en": "Deepslate",
+    "fa": "سنگ عميق",
+    "id": "minecraft:deepslate"
+  },
+  {
+    "row": 305,
+    "en": "Deepslate Bricks",
+    "fa": "آجرسنگ عميق",
+    "id": "minecraft:deepslate_bricks"
+  },
+  {
+    "row": 306,
+    "en": "Deepslate Brick Stairs",
+    "fa": "پله آجرسنگ عميق",
+    "id": "minecraft:deepslate_brick_stairs"
+  },
+  {
+    "row": 307,
+    "en": "Deepslate Brick Wall",
+    "fa": "ديوار آجرسنگ عميق",
+    "id": "minecraft:deepslate_brick_wall"
+  },
+  {
+    "row": 308,
+    "en": "Deepslate Coal Ore",
+    "fa": "سنگ معدن عميق زغال",
+    "id": "minecraft:deepslate_coal_ore"
+  },
+  {
+    "row": 309,
+    "en": "Deepslate Copper Ore",
+    "fa": "سنگ معدن عميق مس",
+    "id": "minecraft:deepslate_copper_ore"
+  },
+  {
+    "row": 310,
+    "en": "Deepslate Diamond Ore",
+    "fa": "سنگ معدن عميق الماس",
+    "id": "minecraft:deepslate_diamond_ore"
+  },
+  {
+    "row": 311,
+    "en": "Deepslate Emerald Ore",
+    "fa": "سنگ معدن عميق زمرد",
+    "id": "minecraft:deepslate_emerald_ore"
+  },
+  {
+    "row": 312,
+    "en": "Deepslate Gold Ore",
+    "fa": "سنگ معدن عميق طلا",
+    "id": "minecraft:deepslate_gold_ore"
+  },
+  {
+    "row": 313,
+    "en": "Deepslate Iron Ore",
+    "fa": "سنگ معدن عميق آهن",
+    "id": "minecraft:deepslate_iron_ore"
+  },
+  {
+    "row": 314,
+    "en": "Deepslate Lapis Lazuli Ore",
+    "fa": "سنگ معدن عميق لاجورد",
+    "id": "minecraft:deepslate_lapis_lazuli_ore"
+  },
+  {
+    "row": 315,
+    "en": "Deepslate Redstone Ore",
+    "fa": "سنگ معدن عميق ردستون",
+    "id": "minecraft:deepslate_redstone_ore"
+  },
+  {
+    "row": 316,
+    "en": "Deepslate Tiles",
+    "fa": "کاشی سنگ عميق",
+    "id": "minecraft:deepslate_tiles"
+  },
+  {
+    "row": 317,
+    "en": "Deepslate Tile Slab",
+    "fa": "نيمه کاشی سنگ عميق",
+    "id": "minecraft:deepslate_tile_slab"
+  },
+  {
+    "row": 318,
+    "en": "Deepslate Tile Stairs",
+    "fa": "پله کاشی سنگ عميق",
+    "id": "minecraft:deepslate_tile_stairs"
+  },
+  {
+    "row": 319,
+    "en": "Deepslate Tile Wall",
+    "fa": "ديوار کاشی سنگ عميق",
+    "id": "minecraft:deepslate_tile_wall"
+  },
+  {
+    "row": 320,
+    "en": "Detector Rail",
+    "fa": "ريل تشخيص‌دهنده",
+    "id": "minecraft:detector_rail"
+  },
+  {
+    "row": 321,
+    "en": "Diamond Ore",
+    "fa": "سنگ معدن الماس",
+    "id": "minecraft:diamond_ore"
+  },
+  {
+    "row": 322,
+    "en": "Diorite",
+    "fa": "ديوريت",
+    "id": "minecraft:diorite"
+  },
+  {
+    "row": 323,
+    "en": "Diorite Slab",
+    "fa": "نيمه ديوريت",
+    "id": "minecraft:diorite_slab"
+  },
+  {
+    "row": 324,
+    "en": "Diorite Stairs",
+    "fa": "پله ديوريت",
+    "id": "minecraft:diorite_stairs"
+  },
+  {
+    "row": 325,
+    "en": "Diorite Wall",
+    "fa": "ديوار ديوريت",
+    "id": "minecraft:diorite_wall"
+  },
+  {
+    "row": 326,
+    "en": "Dirt",
+    "fa": "خاک",
+    "id": "minecraft:dirt"
+  },
+  {
+    "row": 327,
+    "en": "Dirt Path",
+    "fa": "مسیر خاکی",
+    "id": "minecraft:dirt_path"
+  },
+  {
+    "row": 328,
+    "en": "Dispenser",
+    "fa": "توزيعگر",
+    "id": "minecraft:dispenser"
+  },
+  {
+    "row": 329,
+    "en": "Dragon Egg",
+    "fa": "تخم اژدها",
+    "id": "minecraft:dragon_egg"
+  },
+  {
+    "row": 330,
+    "en": "Dragon Head",
+    "fa": "سر اژدها",
+    "id": "minecraft:dragon_head"
+  },
+  {
+    "row": 331,
+    "en": "Dried Ghast",
+    "fa": "گاست خشک‌شده",
+    "id": "minecraft:dried_ghast"
+  },
+  {
+    "row": 332,
+    "en": "Dried Kelp Block",
+    "fa": "بلوک جلبک دريايی خشک شده",
+    "id": "minecraft:dried_kelp_block"
+  },
+  {
+    "row": 333,
+    "en": "Dripstone Block",
+    "fa": "بلوک چکنده‌سنگ",
+    "id": "minecraft:dripstone_block"
+  },
+  {
+    "row": 334,
+    "en": "Dropper",
+    "fa": "پرتابگر",
+    "id": "minecraft:dropper"
+  },
+  {
+    "row": 335,
+    "en": "Emerald Ore",
+    "fa": "سنگ معدن زمرد",
+    "id": "minecraft:emerald_ore"
+  },
+  {
+    "row": 336,
+    "en": "Enchanting Table",
+    "fa": "ميز افسونگری",
+    "id": "minecraft:enchanting_table"
+  },
+  {
+    "row": 337,
+    "en": "End Portal Frame",
+    "fa": "چارچوب درگاه فرجام",
+    "id": "minecraft:end_portal_frame"
+  },
+  {
+    "row": 338,
+    "en": "End Rod",
+    "fa": "ميله فرجام",
+    "id": "minecraft:end_rod"
+  },
+  {
+    "row": 339,
+    "en": "End Stone",
+    "fa": "سنگ فرجام",
+    "id": "minecraft:end_stone"
+  },
+  {
+    "row": 340,
+    "en": "End Stone Brick Slab",
+    "fa": "آجر سنگ اند نصف",
+    "id": "minecraft:end_stone_brick_slab"
+  },
+  {
+    "row": 341,
+    "en": "End Stone Brick Stairs",
+    "fa": "پله آجر سنگ اند",
+    "id": "minecraft:end_stone_brick_stairs"
+  },
+  {
+    "row": 342,
+    "en": "End Stone Brick Wall",
+    "fa": "ديوار آجر سنگ اند",
+    "id": "minecraft:end_stone_brick_wall"
+  },
+  {
+    "row": 343,
+    "en": "End Stone Bricks",
+    "fa": "آجر سنگ اند",
+    "id": "minecraft:end_stone_bricks"
+  },
+  {
+    "row": 344,
+    "en": "Ender Chest",
+    "fa": "صندوقچه فرجام",
+    "id": "minecraft:ender_chest"
+  },
+  {
+    "row": 345,
+    "en": "Exposed Chiseled Copper",
+    "fa": "مس تراش خورده هوا ديده",
+    "id": "minecraft:exposed_chiseled_copper"
+  },
+  {
+    "row": 346,
+    "en": "Exposed Copper",
+    "fa": "مس درمعرض هوا قرارگرفته",
+    "id": "minecraft:exposed_copper"
+  },
+  {
+    "row": 347,
+    "en": "Exposed Copper Bulb",
+    "fa": "لامپ مس هوا ديده",
+    "id": "minecraft:exposed_copper_bulb"
+  },
+  {
+    "row": 348,
+    "en": "Exposed Copper Door",
+    "fa": "درب مس هوا ديده",
+    "id": "minecraft:exposed_copper_door"
+  },
+  {
+    "row": 349,
+    "en": "Copper Golem Statue",
+    "fa": "مجسمه غول مسی هوا ديده",
+    "id": "minecraft:exposed_copper_golem_statue"
+  },
+  {
+    "row": 350,
+    "en": "Exposed Copper Grate",
+    "fa": "قفس مس هوا ديده",
+    "id": "minecraft:exposed_copper_grate"
+  },
+  {
+    "row": 351,
+    "en": "Exposed Copper Trapdoor",
+    "fa": "دريچه مس هوا ديده",
+    "id": "minecraft:exposed_copper_trapdoor"
+  },
+  {
+    "row": 352,
+    "en": "Exposed Cut Copper",
+    "fa": "بریده مس درمعرض هوا قرارگرفته",
+    "id": "minecraft:exposed_cut_copper"
+  },
+  {
+    "row": 353,
+    "en": "Exposed Cut Copper Slab",
+    "fa": "نيمه مس بریده درمعرض هوا قرارگرفته شده",
+    "id": "minecraft:exposed_cut_copper_slab"
+  },
+  {
+    "row": 354,
+    "en": "Exposed Cut Copper Stairs",
+    "fa": "پله بریده مسی درمعرض هوا قرارگرفته",
+    "id": "minecraft:exposed_cut_copper_stairs"
+  },
+  {
+    "row": 355,
+    "en": "Farmland",
+    "fa": "خاک مزرعه",
+    "id": "minecraft:farmland"
+  },
+  {
+    "row": 356,
+    "en": "Fern",
+    "fa": "بوته سرخس",
+    "id": "minecraft:fern"
+  },
+  {
+    "row": 357,
+    "en": "Fire",
+    "fa": "آتش",
+    "id": "minecraft:fire"
+  },
+  {
+    "row": 358,
+    "en": "Fire Coral",
+    "fa": "مرجان آتشین",
+    "id": "minecraft:fire_coral"
+  },
+  {
+    "row": 359,
+    "en": "Fire Coral Block",
+    "fa": "بلوک مرجان آتشین",
+    "id": "minecraft:fire_coral_block"
+  },
+  {
+    "row": 360,
+    "en": "Fire Coral Fan",
+    "fa": "مرجان آتشین",
+    "id": "minecraft:fire_coral_fan"
+  },
+  {
+    "row": 361,
+    "en": "Fletching Table",
+    "fa": "ميز تيرِكمان سازی",
+    "id": "minecraft:fletching_table"
+  },
+  {
+    "row": 362,
+    "en": "Flower Pot",
+    "fa": "گلدان",
+    "id": "minecraft:flower_pot"
+  },
+  {
+    "row": 363,
+    "en": "Flowering Azalea",
+    "fa": "آزالیا گل‌دهنده",
+    "id": "minecraft:flowering_azalea"
+  },
+  {
+    "row": 364,
+    "en": "Flowering Azalea Leaves",
+    "fa": "برگ های گل‌دهنده آزالیا",
+    "id": "minecraft:flowering_azalea_leaves"
+  },
+  {
+    "row": 365,
+    "en": "Frogspawn",
+    "fa": "تخم قورباغه",
+    "id": "minecraft:frogspawn"
+  },
+  {
+    "row": 366,
+    "en": "Furnace",
+    "fa": "اجاق",
+    "id": "minecraft:furnace"
+  },
+  {
+    "row": 367,
+    "en": "Gilded Blackstone",
+    "fa": "سياه‌سنگ تذهيب شده",
+    "id": "minecraft:gilded_blackstone"
+  },
+  {
+    "row": 368,
+    "en": "Glass",
+    "fa": "شيشه",
+    "id": "minecraft:glass"
+  },
+  {
+    "row": 369,
+    "en": "Glass Pane",
+    "fa": "شيشه پنجره",
+    "id": "minecraft:glass_pane"
+  },
+  {
+    "row": 370,
+    "en": "Glow Item Frame",
+    "fa": "قاب آيتم درخشان",
+    "id": "minecraft:glow_item_frame"
+  },
+  {
+    "row": 371,
+    "en": "Glow Lichen",
+    "fa": "گلسنگ نورانی",
+    "id": "minecraft:glow_lichen"
+  },
+  {
+    "row": 372,
+    "en": "Glowstone",
+    "fa": "سنگ روشنا",
+    "id": "minecraft:glowstone"
+  },
+  {
+    "row": 373,
+    "en": "Gold Ore",
+    "fa": "سنگ معدن طلا",
+    "id": "minecraft:gold_ore"
+  },
+  {
+    "row": 374,
+    "en": "Granite",
+    "fa": "گرانيت",
+    "id": "minecraft:granite"
+  },
+  {
+    "row": 375,
+    "en": "Granite Slab",
+    "fa": "نيمه گرانيت",
+    "id": "minecraft:granite_slab"
+  },
+  {
+    "row": 376,
+    "en": "Granite Stairs",
+    "fa": "پله گرانيت",
+    "id": "minecraft:granite_stairs"
+  },
+  {
+    "row": 377,
+    "en": "Granite Wall",
+    "fa": "ديوار گرانيت",
+    "id": "minecraft:granite_wall"
+  },
+  {
+    "row": 378,
+    "en": "Grass",
+    "fa": "چمن",
+    "id": "minecraft:grass"
+  },
+  {
+    "row": 379,
+    "en": "Grass Block",
+    "fa": "بلوک چمن",
+    "id": "minecraft:grass_block"
+  },
+  {
+    "row": 380,
+    "en": "Gravel",
+    "fa": "ريگ",
+    "id": "minecraft:gravel"
+  },
+  {
+    "row": 381,
+    "en": "Gray Banner",
+    "fa": "پرچم خاکستری",
+    "id": "minecraft:gray_banner"
+  },
+  {
+    "row": 382,
+    "en": "Gray Bed",
+    "fa": "تخت خاکستری",
+    "id": "minecraft:gray_bed"
+  },
+  {
+    "row": 383,
+    "en": "Gray Candle",
+    "fa": "شمع خاکستری",
+    "id": "minecraft:gray_candle"
+  },
+  {
+    "row": 384,
+    "en": "Gray Carpet",
+    "fa": "فرش خاکستری",
+    "id": "minecraft:gray_carpet"
+  },
+  {
+    "row": 385,
+    "en": "Gray Concrete",
+    "fa": "بتن خاکستری",
+    "id": "minecraft:gray_concrete"
+  },
+  {
+    "row": 386,
+    "en": "Gray Concrete Powder",
+    "fa": "پودر بتن خاکستری",
+    "id": "minecraft:gray_concrete_powder"
+  },
+  {
+    "row": 387,
+    "en": "Gray Glazed Terracotta",
+    "fa": "سفال لعاب داده شده خاکستری",
+    "id": "minecraft:gray_glazed_terracotta"
+  },
+  {
+    "row": 388,
+    "en": "Gray Shulker Box",
+    "fa": "جعبه خاکستری شالکر",
+    "id": "minecraft:gray_shulker_box"
+  },
+  {
+    "row": 389,
+    "en": "Gray Stained Glass",
+    "fa": "شيشه خاکستری رنگ",
+    "id": "minecraft:gray_stained_glass"
+  },
+  {
+    "row": 390,
+    "en": "Gray Stained Glass Pane",
+    "fa": "شيشه پنجره خاکستری رنگ",
+    "id": "minecraft:gray_stained_glass_pane"
+  },
+  {
+    "row": 391,
+    "en": "Gray Terracotta",
+    "fa": "سفال خاکستری",
+    "id": "minecraft:gray_terracotta"
+  },
+  {
+    "row": 392,
+    "en": "Gray Wool",
+    "fa": "پشم خاکستري",
+    "id": "minecraft:gray_wool"
+  },
+  {
+    "row": 393,
+    "en": "Green Banner",
+    "fa": "پرچم سبز",
+    "id": "minecraft:green_banner"
+  },
+  {
+    "row": 394,
+    "en": "Green Bed",
+    "fa": "تخت سبز",
+    "id": "minecraft:green_bed"
+  },
+  {
+    "row": 395,
+    "en": "Green Candle",
+    "fa": "شمع سبز",
+    "id": "minecraft:green_candle"
+  },
+  {
+    "row": 396,
+    "en": "Green Carpet",
+    "fa": "فرش سبز",
+    "id": "minecraft:green_carpet"
+  },
+  {
+    "row": 397,
+    "en": "Green Concrete",
+    "fa": "بتن سبز",
+    "id": "minecraft:green_concrete"
+  },
+  {
+    "row": 398,
+    "en": "Green Concrete Powder",
+    "fa": "پودر بتن سبز",
+    "id": "minecraft:green_concrete_powder"
+  },
+  {
+    "row": 399,
+    "en": "Green Glazed Terracotta",
+    "fa": "سفال لعاب داده شده سبز",
+    "id": "minecraft:green_glazed_terracotta"
+  },
+  {
+    "row": 400,
+    "en": "Green Shulker Box",
+    "fa": "جعبه سبز شالکر",
+    "id": "minecraft:green_shulker_box"
+  },
+  {
+    "row": 401,
+    "en": "Green Stained Glass",
+    "fa": "شيشه سبز رنگ",
+    "id": "minecraft:green_stained_glass"
+  },
+  {
+    "row": 402,
+    "en": "Green Stained Glass Pane",
+    "fa": "شيشه پنجره سبز رنگ",
+    "id": "minecraft:green_stained_glass_pane"
+  },
+  {
+    "row": 403,
+    "en": "Green Terracotta",
+    "fa": "سفال سبز",
+    "id": "minecraft:green_terracotta"
+  },
+  {
+    "row": 404,
+    "en": "Green Wool",
+    "fa": "پشم سبز",
+    "id": "minecraft:green_wool"
+  },
+  {
+    "row": 405,
+    "en": "Grindstone",
+    "fa": "سنگ سمباده",
+    "id": "minecraft:grindstone"
+  },
+  {
+    "row": 406,
+    "en": "Hanging Roots",
+    "fa": "ریشه های آویزان",
+    "id": "minecraft:hanging_roots"
+  },
+  {
+    "row": 407,
+    "en": "Hay Bale",
+    "fa": "بلوک گندم",
+    "id": "minecraft:hay_block"
+  },
+  {
+    "row": 408,
+    "en": "Heavy Core",
+    "fa": "هسته سنگين",
+    "id": "minecraft:heavy_core"
+  },
+  {
+    "row": 409,
+    "en": "Heavy Weighted Pressure Plate",
+    "fa": "صفحه فشاری سنگین وزن",
+    "id": "minecraft:heavy_weighted_pressure_plate"
+  },
+  {
+    "row": 410,
+    "en": "Birch Shelf",
+    "fa": "قفسه کتاب توس",
+    "id": "minecraft:birch_shelf"
+  },
+  {
+    "row": 411,
+    "en": "Honey Block",
+    "fa": "بلوک عسل",
+    "id": "minecraft:honey_block"
+  },
+  {
+    "row": 412,
+    "en": "Honeycomb Block",
+    "fa": "بلوک موم عسل",
+    "id": "minecraft:honeycomb_block"
+  },
+  {
+    "row": 413,
+    "en": "Hopper",
+    "fa": "قيف",
+    "id": "minecraft:hopper"
+  },
+  {
+    "row": 414,
+    "en": "Horn Coral",
+    "fa": "مرجان شاخکی",
+    "id": "minecraft:horn_coral"
+  },
+  {
+    "row": 415,
+    "en": "Horn Coral Block",
+    "fa": "بلوک مرجان شاخکی",
+    "id": "minecraft:horn_coral_block"
+  },
+  {
+    "row": 416,
+    "en": "Horn Coral Fan",
+    "fa": "مرجان شاخدار",
+    "id": "minecraft:horn_coral_fan"
+  },
+  {
+    "row": 417,
+    "en": "Ice",
+    "fa": "يخ",
+    "id": "minecraft:ice"
+  },
+  {
+    "row": 418,
+    "en": "Infested Chiseled Stone Bricks",
+    "fa": "آجر سنگ تراش خورده آفت زده",
+    "id": "minecraft:infested_chiseled_stone_bricks"
+  },
+  {
+    "row": 419,
+    "en": "Infested Cobblestone",
+    "fa": "قلوه سنگ آفت زده",
+    "id": "minecraft:infested_cobblestone"
+  },
+  {
+    "row": 420,
+    "en": "Infested Cracked Stone Bricks",
+    "fa": "آجرسنگ ترک برداشته آفت زده",
+    "id": "minecraft:infested_cracked_stone_bricks"
+  },
+  {
+    "row": 421,
+    "en": "Infested Deepslate",
+    "fa": "سنگ عميق آفت‌زده",
+    "id": "minecraft:infested_deepslate"
+  },
+  {
+    "row": 422,
+    "en": "Infested Mossy Stone Bricks",
+    "fa": "آجرسنگ لجنی آفت زده",
+    "id": "minecraft:infested_mossy_stone_bricks"
+  },
+  {
+    "row": 423,
+    "en": "Infested Stone",
+    "fa": "سنگ آفت زده",
+    "id": "minecraft:infested_stone"
+  },
+  {
+    "row": 424,
+    "en": "Infested Stone Bricks",
+    "fa": "آجرسنگ آفت زده",
+    "id": "minecraft:infested_stone_bricks"
+  },
+  {
+    "row": 425,
+    "en": "Iron Bars",
+    "fa": "ميله هایآهني",
+    "id": "minecraft:iron_bars"
+  },
+  {
+    "row": 426,
+    "en": "Iron Door",
+    "fa": "درب آهنی",
+    "id": "minecraft:iron_door"
+  },
+  {
+    "row": 427,
+    "en": "Iron Ore",
+    "fa": "سنگ معدن آهن",
+    "id": "minecraft:iron_ore"
+  },
+  {
+    "row": 428,
+    "en": "Iron Trapdoor",
+    "fa": "دريچه آهنی",
+    "id": "minecraft:iron_trapdoor"
+  },
+  {
+    "row": 429,
+    "en": "Item Frame",
+    "fa": "قاب",
+    "id": "minecraft:item_frame"
+  },
+  {
+    "row": 430,
+    "en": "Jack o’Lantern",
+    "fa": "کدوتنبل نورانی",
+    "id": "minecraft:jack_o_lantern"
+  },
+  {
+    "row": 431,
+    "en": "Jigsaw Block",
+    "fa": "بلاک منبت کاری",
+    "id": "minecraft:jigsaw"
+  },
+  {
+    "row": 432,
+    "en": "Jukebox",
+    "fa": "جعبه موسيقي",
+    "id": "minecraft:jukebox"
+  },
+  {
+    "row": 433,
+    "en": "Jungle Button",
+    "fa": "دکمه جنگلی",
+    "id": "minecraft:jungle_button"
+  },
+  {
+    "row": 434,
+    "en": "Jungle Door",
+    "fa": "درب جنگلی",
+    "id": "minecraft:jungle_door"
+  },
+  {
+    "row": 435,
+    "en": "Jungle Fence",
+    "fa": "نرده جنگلی",
+    "id": "minecraft:jungle_fence"
+  },
+  {
+    "row": 436,
+    "en": "Jungle Fence Gate",
+    "fa": "درب نرده جنگلی",
+    "id": "minecraft:jungle_fence_gate"
+  },
+  {
+    "row": 437,
+    "en": "Jungle Hanging Sign",
+    "fa": "تابلو آويزان چوب جنگل",
+    "id": "minecraft:jungle_hanging_sign"
+  },
+  {
+    "row": 438,
+    "en": "Jungle Leaves",
+    "fa": "برگ جنگلی",
+    "id": "minecraft:jungle_leaves"
+  },
+  {
+    "row": 439,
+    "en": "Jungle Log",
+    "fa": "کنده ی چوب جنگلی",
+    "id": "minecraft:jungle_log"
+  },
+  {
+    "row": 440,
+    "en": "Jungle Planks",
+    "fa": "الوار جنگلی",
+    "id": "minecraft:jungle_planks"
+  },
+  {
+    "row": 441,
+    "en": "Jungle Pressure Plate",
+    "fa": "صفحه فشاری جنگلی",
+    "id": "minecraft:jungle_pressure_plate"
+  },
+  {
+    "row": 442,
+    "en": "Jungle Sapling",
+    "fa": "نحال درخت جنگلی",
+    "id": "minecraft:jungle_sapling"
+  },
+  {
+    "row": 443,
+    "en": "Jungle Shelf",
+    "fa": "قفسه کتاب جنگل",
+    "id": "minecraft:jungle_shelf"
+  },
+  {
+    "row": 444,
+    "en": "Jungle Sign",
+    "fa": "تابلو چوب جنگلی",
+    "id": "minecraft:jungle_sign"
+  },
+  {
+    "row": 445,
+    "en": "Jungle Slab",
+    "fa": "تخته جنگلی",
+    "id": "minecraft:jungle_slab"
+  },
+  {
+    "row": 446,
+    "en": "Jungle Stairs",
+    "fa": "پله چوب جنگلی",
+    "id": "minecraft:jungle_stairs"
+  },
+  {
+    "row": 447,
+    "en": "Jungle Trapdoor",
+    "fa": "دريچه‌ی جنگلی",
+    "id": "minecraft:jungle_trapdoor"
+  },
+  {
+    "row": 448,
+    "en": "Jungle Wood",
+    "fa": "چوب جنگلی",
+    "id": "minecraft:jungle_wood"
+  },
+  {
+    "row": 449,
+    "en": "Kelp",
+    "fa": "جلبک دريايی",
+    "id": "minecraft:kelp"
+  },
+  {
+    "row": 450,
+    "en": "Ladder",
+    "fa": "نردبان",
+    "id": "minecraft:ladder"
+  },
+  {
+    "row": 451,
+    "en": "Lantern",
+    "fa": "فانوس",
+    "id": "minecraft:lantern"
+  },
+  {
+    "row": 452,
+    "en": "Lapis Lazuli Ore",
+    "fa": "سنگ معدن لاجورد",
+    "id": "minecraft:lapis_ore"
+  },
+  {
+    "row": 453,
+    "en": "Large Amethyst Bud",
+    "fa": "جوانه بزرگ ياقوت ارغوانی",
+    "id": "minecraft:large_amethyst_bud"
+  },
+  {
+    "row": 454,
+    "en": "Large Fern",
+    "fa": "سرخس بزرگ",
+    "id": "minecraft:large_fern"
+  },
+  {
+    "row": 455,
+    "en": "Lava",
+    "fa": "گدازه",
+    "id": "minecraft:lava"
+  },
+  {
+    "row": 456,
+    "en": "Lectern",
+    "fa": "ميز قرائت",
+    "id": "minecraft:lectern"
+  },
+  {
+    "row": 457,
+    "en": "Lever",
+    "fa": "اهرم",
+    "id": "minecraft:lever"
+  },
+  {
+    "row": 458,
+    "en": "Light Block",
+    "fa": "روشنايی",
+    "id": "minecraft:light"
+  },
+  {
+    "row": 459,
+    "en": "Light Blue Banner",
+    "fa": "پرچم آبی روشن",
+    "id": "minecraft:light_blue_banner"
+  },
+  {
+    "row": 460,
+    "en": "Light Blue Bed",
+    "fa": "تخت آبی روشن",
+    "id": "minecraft:light_blue_bed"
+  },
+  {
+    "row": 461,
+    "en": "Light Blue Candle",
+    "fa": "شمع آبی روشن",
+    "id": "minecraft:light_blue_candle"
+  },
+  {
+    "row": 462,
+    "en": "Light Blue Carpet",
+    "fa": "فرش آبی روشن",
+    "id": "minecraft:light_blue_carpet"
+  },
+  {
+    "row": 463,
+    "en": "Light Blue Concrete",
+    "fa": "بتن آبی روشن",
+    "id": "minecraft:light_blue_concrete"
+  },
+  {
+    "row": 464,
+    "en": "Light Blue Concrete Powder",
+    "fa": "پودر بتن آبی روشن",
+    "id": "minecraft:light_blue_concrete_powder"
+  },
+  {
+    "row": 465,
+    "en": "Light Blue Glazed Terracotta",
+    "fa": "سفال لعاب داده شده آبی روشن",
+    "id": "minecraft:light_blue_glazed_terracotta"
+  },
+  {
+    "row": 466,
+    "en": "Light Blue Shulker Box",
+    "fa": "جعبه آبی روشن شالکر",
+    "id": "minecraft:light_blue_shulker_box"
+  },
+  {
+    "row": 467,
+    "en": "Light Blue Stained Glass",
+    "fa": "شيشه رنگ آبی روشن",
+    "id": "minecraft:light_blue_stained_glass"
+  },
+  {
+    "row": 468,
+    "en": "Light Blue Stained Glass Pane",
+    "fa": "شيشه پنجره رنگ آبی روشن",
+    "id": "minecraft:light_blue_stained_glass_pane"
+  },
+  {
+    "row": 469,
+    "en": "Light Blue Terracotta",
+    "fa": "سفال آبی روشن",
+    "id": "minecraft:light_blue_terracotta"
+  },
+  {
+    "row": 470,
+    "en": "Light Blue Wool",
+    "fa": "پشم آبي آسماني",
+    "id": "minecraft:light_blue_wool"
+  },
+  {
+    "row": 471,
+    "en": "Light Gray Banner",
+    "fa": "پرچم نقره‌ای",
+    "id": "minecraft:light_gray_banner"
+  },
+  {
+    "row": 472,
+    "en": "Light Gray Bed",
+    "fa": "تخت خاکستری روشن",
+    "id": "minecraft:light_gray_bed"
+  },
+  {
+    "row": 473,
+    "en": "Light Gray Candle",
+    "fa": "شمع خاکستری روشن",
+    "id": "minecraft:light_gray_candle"
+  },
+  {
+    "row": 474,
+    "en": "Light Gray Carpet",
+    "fa": "فرش نقره‌ای",
+    "id": "minecraft:light_gray_carpet"
+  },
+  {
+    "row": 475,
+    "en": "Light Gray Concrete",
+    "fa": "بتن خاکستری روشن",
+    "id": "minecraft:light_gray_concrete"
+  },
+  {
+    "row": 476,
+    "en": "Light Gray Concrete Powder",
+    "fa": "پودر بتن خاکستری روشن",
+    "id": "minecraft:light_gray_concrete_powder"
+  },
+  {
+    "row": 477,
+    "en": "Light Gray Glazed Terracotta",
+    "fa": "سفال لعاب داده شده خاکستری روشن",
+    "id": "minecraft:light_gray_glazed_terracotta"
+  },
+  {
+    "row": 478,
+    "en": "Light Gray Shulker Box",
+    "fa": "جعبه نقره‌ای شالکر",
+    "id": "minecraft:light_gray_shulker_box"
+  },
+  {
+    "row": 479,
+    "en": "Light Gray Stained Glass",
+    "fa": "شيشه نقره‌ای رنگ",
+    "id": "minecraft:light_gray_stained_glass"
+  },
+  {
+    "row": 480,
+    "en": "Light Gray Stained Glass Pane",
+    "fa": "شيشه پنجره نقره‌ای رنگ",
+    "id": "minecraft:light_gray_stained_glass_pane"
+  },
+  {
+    "row": 481,
+    "en": "Light Gray Terracotta",
+    "fa": "سفال خاکستری روشن",
+    "id": "minecraft:light_gray_terracotta"
+  },
+  {
+    "row": 482,
+    "en": "Light Gray Wool",
+    "fa": "پشم نقره اي",
+    "id": "minecraft:light_gray_wool"
+  },
+  {
+    "row": 483,
+    "en": "Light Weighted Pressure Plate",
+    "fa": "صفحه فشاری سبک وزن",
+    "id": "minecraft:light_weighted_pressure_plate"
+  },
+  {
+    "row": 484,
+    "en": "Lightning Rod",
+    "fa": "ميله برق گير",
+    "id": "minecraft:lightning_rod"
+  },
+  {
+    "row": 485,
+    "en": "Lilac",
+    "fa": "گل ياس",
+    "id": "minecraft:lilac"
+  },
+  {
+    "row": 486,
+    "en": "Lily of the Valley",
+    "fa": "گل زنبق",
+    "id": "minecraft:lily_of_the_valley"
+  },
+  {
+    "row": 487,
+    "en": "Lily Pad",
+    "fa": "زنبق دريايي",
+    "id": "minecraft:lily_pad"
+  },
+  {
+    "row": 488,
+    "en": "Lime Banner",
+    "fa": "پرچم سبز روشن",
+    "id": "minecraft:lime_banner"
+  },
+  {
+    "row": 489,
+    "en": "Lime Bed",
+    "fa": "تخت سبز روشن",
+    "id": "minecraft:lime_bed"
+  },
+  {
+    "row": 490,
+    "en": "Lime Candle",
+    "fa": "شمع سبز روشن",
+    "id": "minecraft:lime_candle"
+  },
+  {
+    "row": 491,
+    "en": "Lime Carpet",
+    "fa": "فرش سبز روشن",
+    "id": "minecraft:lime_carpet"
+  },
+  {
+    "row": 492,
+    "en": "Lime Concrete",
+    "fa": "بتن سبز روشن",
+    "id": "minecraft:lime_concrete"
+  },
+  {
+    "row": 493,
+    "en": "Lime Concrete Powder",
+    "fa": "پودر بتن سبز روشن",
+    "id": "minecraft:lime_concrete_powder"
+  },
+  {
+    "row": 494,
+    "en": "Lime Glazed Terracotta",
+    "fa": "سفال لعاب داده شده سبز روشن",
+    "id": "minecraft:lime_glazed_terracotta"
+  },
+  {
+    "row": 495,
+    "en": "Lime Shulker Box",
+    "fa": "جعبه سبز روشن شالکر",
+    "id": "minecraft:lime_shulker_box"
+  },
+  {
+    "row": 496,
+    "en": "Lime Stained Glass",
+    "fa": "شيشه رنگ سبز روشن",
+    "id": "minecraft:lime_stained_glass"
+  },
+  {
+    "row": 497,
+    "en": "Lime Stained Glass Pane",
+    "fa": "شيشه پنجره رنگ سبز روشن",
+    "id": "minecraft:lime_stained_glass_pane"
+  },
+  {
+    "row": 498,
+    "en": "Lime Terracotta",
+    "fa": "سفال سبز روشن",
+    "id": "minecraft:lime_terracotta"
+  },
+  {
+    "row": 499,
+    "en": "Lime Wool",
+    "fa": "پشم فسفري",
+    "id": "minecraft:lime_wool"
+  },
+  {
+    "row": 500,
+    "en": "Lodestone",
+    "fa": "سنگ مرتعش",
+    "id": "minecraft:lodestone"
+  },
+  {
+    "row": 501,
+    "en": "Loom",
+    "fa": "بلوک نساجی",
+    "id": "minecraft:loom"
+  },
+  {
+    "row": 502,
+    "en": "Magenta Banner",
+    "fa": "پرچم ارغوانی",
+    "id": "minecraft:magenta_banner"
+  },
+  {
+    "row": 503,
+    "en": "Magenta Bed",
+    "fa": "تخت ارغوانی",
+    "id": "minecraft:magenta_bed"
+  },
+  {
+    "row": 504,
+    "en": "Magenta Candle",
+    "fa": "شمع ارغوانی",
+    "id": "minecraft:magenta_candle"
+  },
+  {
+    "row": 505,
+    "en": "Magenta Carpet",
+    "fa": "فرش ارغوانی",
+    "id": "minecraft:magenta_carpet"
+  },
+  {
+    "row": 506,
+    "en": "Magenta Concrete",
+    "fa": "بتن ارغوانی",
+    "id": "minecraft:magenta_concrete"
+  },
+  {
+    "row": 507,
+    "en": "Magenta Concrete Powder",
+    "fa": "پودر بتن ارغوانی",
+    "id": "minecraft:magenta_concrete_powder"
+  },
+  {
+    "row": 508,
+    "en": "Magenta Glazed Terracotta",
+    "fa": "سفال لعاب داده شده ارغوانی",
+    "id": "minecraft:magenta_glazed_terracotta"
+  },
+  {
+    "row": 509,
+    "en": "Magenta Shulker Box",
+    "fa": "جعبه ارغوانی شالکر",
+    "id": "minecraft:magenta_shulker_box"
+  },
+  {
+    "row": 510,
+    "en": "Magenta Stained Glass",
+    "fa": "شيشه ارغوانی",
+    "id": "minecraft:magenta_stained_glass"
+  },
+  {
+    "row": 511,
+    "en": "Magenta Stained Glass Pane",
+    "fa": "شيشه پنجره ارغوانی رنگ",
+    "id": "minecraft:magenta_stained_glass_pane"
+  },
+  {
+    "row": 512,
+    "en": "Magenta Terracotta",
+    "fa": "سفال ارغوانی",
+    "id": "minecraft:magenta_terracotta"
+  },
+  {
+    "row": 513,
+    "en": "Magenta Wool",
+    "fa": "پشم سرخآبي",
+    "id": "minecraft:magenta_wool"
+  },
+  {
+    "row": 514,
+    "en": "Magma Block",
+    "fa": "بلاک ماگما",
+    "id": "minecraft:magma_block"
+  },
+  {
+    "row": 515,
+    "en": "Mangrove Button",
+    "fa": "دکمه چوب حرا",
+    "id": "minecraft:mangrove_button"
+  },
+  {
+    "row": 516,
+    "en": "Mangrove Door",
+    "fa": "درب درخت حرا",
+    "id": "minecraft:mangrove_door"
+  },
+  {
+    "row": 517,
+    "en": "Mangrove Fence",
+    "fa": "نرده چوب حرا",
+    "id": "minecraft:mangrove_fence"
+  },
+  {
+    "row": 518,
+    "en": "Mangrove Fence Gate",
+    "fa": "درب نرده چوب حرا",
+    "id": "minecraft:mangrove_fence_gate"
+  },
+  {
+    "row": 519,
+    "en": "Mangrove Hanging Sign",
+    "fa": "تابلو آويزان چوب حرا",
+    "id": "minecraft:mangrove_hanging_sign"
+  },
+  {
+    "row": 520,
+    "en": "Mangrove Leaves",
+    "fa": "برگ درخت حرا",
+    "id": "minecraft:mangrove_leaves"
+  },
+  {
+    "row": 521,
+    "en": "Mangrove Log",
+    "fa": "تنه درخت حرا",
+    "id": "minecraft:mangrove_log"
+  },
+  {
+    "row": 522,
+    "en": "Mangrove Pressure Plate",
+    "fa": "صفحه فشاری چوب حرا",
+    "id": "minecraft:mangrove_pressure_plate"
+  },
+  {
+    "row": 523,
+    "en": "Mangrove Propagule",
+    "fa": "جوانه درخت حرا",
+    "id": "minecraft:mangrove_propagule"
+  },
+  {
+    "row": 524,
+    "en": "Mangrove Planks",
+    "fa": "الوار درخت حرا",
+    "id": "minecraft:mangrove_planks"
+  },
+  {
+    "row": 525,
+    "en": "Mangrove Roots",
+    "fa": "ريشه های درخت حرا",
+    "id": "minecraft:mangrove_roots"
+  },
+  {
+    "row": 526,
+    "en": "Mangrove Sign",
+    "fa": "تابلو چوب حرا",
+    "id": "minecraft:mangrove_sign"
+  },
+  {
+    "row": 527,
+    "en": "Mangrove Shelf",
+    "fa": "قفسه کتاب چوب حرا",
+    "id": "minecraft:mangrove_shelf"
+  },
+  {
+    "row": 528,
+    "en": "Mangrove Slab",
+    "fa": "تخته الوار حرا",
+    "id": "minecraft:mangrove_slab"
+  },
+  {
+    "row": 529,
+    "en": "Mangrove Stairs",
+    "fa": "پله چوب حرا",
+    "id": "minecraft:mangrove_stairs"
+  },
+  {
+    "row": 530,
+    "en": "Mangrove Trapdoor",
+    "fa": "دريچه‌ی چوب حرا",
+    "id": "minecraft:mangrove_trapdoor"
+  },
+  {
+    "row": 531,
+    "en": "Mangrove Wood",
+    "fa": "چوب درخت حرا",
+    "id": "minecraft:mangrove_wood"
+  },
+  {
+    "row": 532,
+    "en": "Medium Amethyst Bud",
+    "fa": "جوانه متوسط ياقوت ارغوانی",
+    "id": "minecraft:medium_amethyst_bud"
+  },
+  {
+    "row": 533,
+    "en": "Melon",
+    "fa": "هندوانه",
+    "id": "minecraft:melon"
+  },
+  {
+    "row": 534,
+    "en": "Melon Stem",
+    "fa": "ساقه هندوانه",
+    "id": "minecraft:melon_stem"
+  },
+  {
+    "row": 535,
+    "en": "Monster Spawner",
+    "fa": "تولید کننده",
+    "id": "minecraft:spawner"
+  },
+  {
+    "row": 536,
+    "en": "Moss Block",
+    "fa": "بلوک خزه",
+    "id": "minecraft:moss_block"
+  },
+  {
+    "row": 537,
+    "en": "Moss Carpet",
+    "fa": "فرش خزه‌ای",
+    "id": "minecraft:moss_carpet"
+  },
+  {
+    "row": 538,
+    "en": "Mossy Cobblestone",
+    "fa": "قلوه سنگ لجن زده",
+    "id": "minecraft:mossy_cobblestone"
+  },
+  {
+    "row": 539,
+    "en": "Mossy Cobblestone Slab",
+    "fa": "نيمه قلوه سنگ لجن زده",
+    "id": "minecraft:mossy_cobblestone_slab"
+  },
+  {
+    "row": 540,
+    "en": "Mossy Cobblestone Stairs",
+    "fa": "پله قلوه سنگ لجن زده",
+    "id": "minecraft:mossy_cobblestone_stairs"
+  },
+  {
+    "row": 541,
+    "en": "Mossy Cobblestone Wall",
+    "fa": "ديوار قلوه سنگ لجن زده",
+    "id": "minecraft:mossy_cobblestone_wall"
+  },
+  {
+    "row": 542,
+    "en": "Mossy Stone Brick Slab",
+    "fa": "نيمه آجرسنگ لجن زده",
+    "id": "minecraft:mossy_stone_brick_slab"
+  },
+  {
+    "row": 543,
+    "en": "Mossy Stone Brick Stairs",
+    "fa": "پله آجرسنگ لجن زده",
+    "id": "minecraft:mossy_stone_brick_stairs"
+  },
+  {
+    "row": 544,
+    "en": "Mossy Stone Brick Wall",
+    "fa": "ديوار آجرسنگ لجن زده",
+    "id": "minecraft:mossy_stone_brick_wall"
+  },
+  {
+    "row": 545,
+    "en": "Mossy Stone Bricks",
+    "fa": "آجرسنگ لجن زده",
+    "id": "minecraft:mossy_stone_bricks"
+  },
+  {
+    "row": 546,
+    "en": "Mud",
+    "fa": "گل",
+    "id": "minecraft:mud"
+  },
+  {
+    "row": 547,
+    "en": "Mud Brick Slab",
+    "fa": "نيمه آجر گل",
+    "id": "minecraft:mud_brick_slab"
+  },
+  {
+    "row": 548,
+    "en": "Mud Brick Stairs",
+    "fa": "پله آجر گل",
+    "id": "minecraft:mud_brick_stairs"
+  },
+  {
+    "row": 549,
+    "en": "Mud Brick Wall",
+    "fa": "ديوار آجر گل",
+    "id": "minecraft:mud_brick_wall"
+  },
+  {
+    "row": 550,
+    "en": "Mud Bricks",
+    "fa": "آجر گل",
+    "id": "minecraft:mud_bricks"
+  },
+  {
+    "row": 551,
+    "en": "Muddy Mangrove Roots",
+    "fa": "ريشه های درخت حرا گِلی",
+    "id": "minecraft:muddy_mangrove_roots"
+  },
+  {
+    "row": 552,
+    "en": "Mushroom Stem",
+    "fa": "ساقه قارچ",
+    "id": "minecraft:mushroom_stem"
+  },
+  {
+    "row": 553,
+    "en": "Mycelium",
+    "fa": "قارچخاک",
+    "id": "minecraft:mycelium"
+  },
+  {
+    "row": 554,
+    "en": "Nether Brick Fence",
+    "fa": "حصار ندر",
+    "id": "minecraft:nether_brick_fence"
+  },
+  {
+    "row": 555,
+    "en": "Nether Brick Slab",
+    "fa": "نيمه آجر ندر",
+    "id": "minecraft:nether_brick_slab"
+  },
+  {
+    "row": 556,
+    "en": "Nether Brick Stairs",
+    "fa": "پله آجر ندر",
+    "id": "minecraft:nether_brick_stairs"
+  },
+  {
+    "row": 557,
+    "en": "Nether Brick Wall",
+    "fa": "ديوار آجر ندر",
+    "id": "minecraft:nether_brick_wall"
+  },
+  {
+    "row": 558,
+    "en": "Nether Bricks",
+    "fa": "آجر ندر",
+    "id": "minecraft:nether_bricks"
+  },
+  {
+    "row": 559,
+    "en": "Nether Gold Ore",
+    "fa": "سنگ معدن طلای ندر",
+    "id": "minecraft:nether_gold_ore"
+  },
+  {
+    "row": 560,
+    "en": "Nether Quartz Ore",
+    "fa": "سنگ معدن کوارتز ندر",
+    "id": "minecraft:nether_quartz_ore"
+  },
+  {
+    "row": 561,
+    "en": "Nether Sprouts",
+    "fa": "جوانه ندری",
+    "id": "minecraft:nether_sprouts"
+  },
+  {
+    "row": 562,
+    "en": "Nether Wart",
+    "fa": "زگيل ندر",
+    "id": "minecraft:nether_wart"
+  },
+  {
+    "row": 563,
+    "en": "Nether Wart Block",
+    "fa": "بلوک زگيل ندر",
+    "id": "minecraft:nether_wart_block"
+  },
+  {
+    "row": 564,
+    "en": "Netherrack",
+    "fa": "سنگ ندر",
+    "id": "minecraft:netherrack"
+  },
+  {
+    "row": 565,
+    "en": "Note Block",
+    "fa": "بلوک نت",
+    "id": "minecraft:note_block"
+  },
+  {
+    "row": 566,
+    "en": "Oak Button",
+    "fa": "دکمه بلوطی",
+    "id": "minecraft:oak_button"
+  },
+  {
+    "row": 567,
+    "en": "Oak Door",
+    "fa": "درب بلوط",
+    "id": "minecraft:oak_door"
+  },
+  {
+    "row": 568,
+    "en": "Oak Fence",
+    "fa": "نرده چوبی",
+    "id": "minecraft:oak_fence"
+  },
+  {
+    "row": 569,
+    "en": "Oak Fence Gate",
+    "fa": "دروازه چوبي",
+    "id": "minecraft:oak_fence_gate"
+  },
+  {
+    "row": 570,
+    "en": "Oak Hanging Sign",
+    "fa": "تابلو آويزان چوب بلوط",
+    "id": "minecraft:oak_hanging_sign"
+  },
+  {
+    "row": 571,
+    "en": "Oak Leaves",
+    "fa": "برگ بلوط",
+    "id": "minecraft:oak_leaves"
+  },
+  {
+    "row": 572,
+    "en": "Oak Log",
+    "fa": "تنه درخت بلوط",
+    "id": "minecraft:oak_log"
+  },
+  {
+    "row": 573,
+    "en": "Oak Planks",
+    "fa": "الوار بلوط",
+    "id": "minecraft:oak_planks"
+  },
+  {
+    "row": 574,
+    "en": "Oak Pressure Plate",
+    "fa": "صفحه فشاری بلوط",
+    "id": "minecraft:oak_pressure_plate"
+  },
+  {
+    "row": 575,
+    "en": "Oak Sapling",
+    "fa": "نهال درخت بلوط",
+    "id": "minecraft:oak_sapling"
+  },
+  {
+    "row": 576,
+    "en": "Oak Sign",
+    "fa": "تابلو چوب بلوط",
+    "id": "minecraft:oak_sign"
+  },
+  {
+    "row": 577,
+    "en": "Oak Slab",
+    "fa": "تخته بلوط",
+    "id": "minecraft:oak_slab"
+  },
+  {
+    "row": 578,
+    "en": "Oak Stairs",
+    "fa": "پله بلوط",
+    "id": "minecraft:oak_stairs"
+  },
+  {
+    "row": 579,
+    "en": "Oak Trapdoor",
+    "fa": "دريچه‌ی بلوطی",
+    "id": "minecraft:oak_trapdoor"
+  },
+  {
+    "row": 580,
+    "en": "Oak Wood",
+    "fa": "چوب بلوط",
+    "id": "minecraft:oak_wood"
+  },
+  {
+    "row": 581,
+    "en": "Observer",
+    "fa": "نظاره‌گر",
+    "id": "minecraft:observer"
+  },
+  {
+    "row": 582,
+    "en": "Obsidian",
+    "fa": "آبسيديان",
+    "id": "minecraft:obsidian"
+  },
+  {
+    "row": 583,
+    "en": "Ochre Froglight",
+    "fa": "نورباغه زردگون",
+    "id": "minecraft:ochre_froglight"
+  },
+  {
+    "row": 584,
+    "en": "Ominous Banner",
+    "fa": "پرچم بديُمن",
+    "id": "minecraft:ominous_banner"
+  },
+  {
+    "row": 585,
+    "en": "Ominous Trial Spawner",
+    "fa": "احضار کننده آزمايشگر بديُمن",
+    "id": "minecraft:ominous_trial_spawner"
+  },
+  {
+    "row": 586,
+    "en": "Ominous Vault",
+    "fa": "گنجينه بديُمن",
+    "id": "minecraft:ominous_vault"
+  },
+  {
+    "row": 587,
+    "en": "Eyeblossom",
+    "fa": "شکوفه‌چشم باز",
+    "id": "minecraft:open_eyeblossom"
+  },
+  {
+    "row": 588,
+    "en": "Orange Banner",
+    "fa": "پرچم نارنجی",
+    "id": "minecraft:orange_banner"
+  },
+  {
+    "row": 589,
+    "en": "Orange Bed",
+    "fa": "تخت نارنجی",
+    "id": "minecraft:orange_bed"
+  },
+  {
+    "row": 590,
+    "en": "Orange Candle",
+    "fa": "شمع نارنجی",
+    "id": "minecraft:orange_candle"
+  },
+  {
+    "row": 591,
+    "en": "Orange Carpet",
+    "fa": "فرش نارنجی",
+    "id": "minecraft:orange_carpet"
+  },
+  {
+    "row": 592,
+    "en": "Orange Concrete",
+    "fa": "بتن نارنجی",
+    "id": "minecraft:orange_concrete"
+  },
+  {
+    "row": 593,
+    "en": "Orange Concrete Powder",
+    "fa": "پودر بتن نارنجی",
+    "id": "minecraft:orange_concrete_powder"
+  },
+  {
+    "row": 594,
+    "en": "Orange Glazed Terracotta",
+    "fa": "سفال لعاب داده شده نارنجی",
+    "id": "minecraft:orange_glazed_terracotta"
+  },
+  {
+    "row": 595,
+    "en": "Orange Shulker Box",
+    "fa": "جعبه نارنجی شالکر",
+    "id": "minecraft:orange_shulker_box"
+  },
+  {
+    "row": 596,
+    "en": "Orange Stained Glass",
+    "fa": "شيشه نارنجی رنگ",
+    "id": "minecraft:orange_stained_glass"
+  },
+  {
+    "row": 597,
+    "en": "Orange Stained Glass Pane",
+    "fa": "شيشه پنجره نارنجی رنگ",
+    "id": "minecraft:orange_stained_glass_pane"
+  },
+  {
+    "row": 598,
+    "en": "Orange Terracotta",
+    "fa": "سفال نارنجی",
+    "id": "minecraft:orange_terracotta"
+  },
+  {
+    "row": 599,
+    "en": "Orange Tulip",
+    "fa": "گل لاله نارنجی",
+    "id": "minecraft:orange_tulip"
+  },
+  {
+    "row": 600,
+    "en": "Orange Wool",
+    "fa": "پشم نارنجي",
+    "id": "minecraft:orange_wool"
+  },
+  {
+    "row": 601,
+    "en": "Oxeye Daisy",
+    "fa": "گل مينا",
+    "id": "minecraft:oxeye_daisy"
+  },
+  {
+    "row": 602,
+    "en": "Oxidized Chiseled Copper",
+    "fa": "مس تراش خورده اکسيد شده",
+    "id": "minecraft:oxidized_chiseled_copper"
+  },
+  {
+    "row": 603,
+    "en": "Oxidized Copper",
+    "fa": "مس اکسید شده",
+    "id": "minecraft:oxidized_copper"
+  },
+  {
+    "row": 604,
+    "en": "Oxidized Copper Bulb",
+    "fa": "لامپ مس اکسيد شده",
+    "id": "minecraft:oxidized_copper_bulb"
+  },
+  {
+    "row": 605,
+    "en": "Oxidized Copper Chest",
+    "fa": "صندوقچه مس اکسيد شده",
+    "id": "minecraft:oxidized_copper_chest"
+  },
+  {
+    "row": 606,
+    "en": "Oxidized Copper Door",
+    "fa": "درب مس اکسيد شده",
+    "id": "minecraft:oxidized_copper_door"
+  },
+  {
+    "row": 607,
+    "en": "Copper Golem Statue",
+    "fa": "مجسمه غول مسی اکسيد شده",
+    "id": "minecraft:oxidized_copper_golem_statue"
+  },
+  {
+    "row": 608,
+    "en": "Oxidized Copper Grate",
+    "fa": "قفس مس اکسيد شده",
+    "id": "minecraft:oxidized_copper_grate"
+  },
+  {
+    "row": 609,
+    "en": "Oxidized Copper Trapdoor",
+    "fa": "دريچه مس اکسيد شده",
+    "id": "minecraft:oxidized_copper_trapdoor"
+  },
+  {
+    "row": 610,
+    "en": "Oxidized Cut Copper",
+    "fa": "مس بریده اکسید شده",
+    "id": "minecraft:oxidized_cut_copper"
+  },
+  {
+    "row": 611,
+    "en": "Oxidized Cut Copper Slab",
+    "fa": "نيمه مس بریده اکسید شده",
+    "id": "minecraft:oxidized_cut_copper_slab"
+  },
+  {
+    "row": 612,
+    "en": "Oxidized Cut Copper Stairs",
+    "fa": "پله بریده مس اکسید شده",
+    "id": "minecraft:oxidized_cut_copper_stairs"
+  },
+  {
+    "row": 613,
+    "en": "Packed Ice",
+    "fa": "يخ فشرده",
+    "id": "minecraft:packed_ice"
+  },
+  {
+    "row": 614,
+    "en": "Packed Mud",
+    "fa": "کاهگِل",
+    "id": "minecraft:packed_mud"
+  },
+  {
+    "row": 615,
+    "en": "Pale Hanging Moss",
+    "fa": "خزه کمرنگ آویزان",
+    "id": "minecraft:pale_hanging_moss"
+  },
+  {
+    "row": 616,
+    "en": "Pale Oak Moss Block",
+    "fa": "بلوک خزه کمرنگ",
+    "id": "minecraft:pale_moss_block"
+  },
+  {
+    "row": 617,
+    "en": "Pale Oak Moss Carpet",
+    "fa": "فرش خزه کمرنگ",
+    "id": "minecraft:pale_moss_carpet"
+  },
+  {
+    "row": 618,
+    "en": "Pale Oak Leaves",
+    "fa": "برگ بلوط کمرنگ",
+    "id": "minecraft:pale_oak_leaves"
+  },
+  {
+    "row": 619,
+    "en": "Pale Oak Log",
+    "fa": "تنه درخت بلوط کمرنگ",
+    "id": "minecraft:pale_oak_log"
+  },
+  {
+    "row": 620,
+    "en": "Pale Oak Planks",
+    "fa": "الوار بلوط کمرنگ",
+    "id": "minecraft:pale_oak_planks"
+  },
+  {
+    "row": 621,
+    "en": "Pale Oak Shelf",
+    "fa": "قفسه کتاب بلوط کمرنگ",
+    "id": "minecraft:pale_oak_shelf"
+  },
+  {
+    "row": 622,
+    "en": "Pale Oak Stairs",
+    "fa": "پله بلوط کمرنگ",
+    "id": "minecraft:pale_oak_stairs"
+  },
+  {
+    "row": 623,
+    "en": "Pale Oak Wood",
+    "fa": "چوب بلوط کمرنگ",
+    "id": "minecraft:pale_oak_wood"
+  },
+  {
+    "row": 624,
+    "en": "Pearlescent Froglight",
+    "fa": "نورباغه مرواریدی",
+    "id": "minecraft:pearlescent_froglight"
+  },
+  {
+    "row": 625,
+    "en": "Peony",
+    "fa": "گل پيونيا",
+    "id": "minecraft:peony"
+  },
+  {
+    "row": 626,
+    "en": "Petrified Oak Slab",
+    "fa": "تخته بلوط خشک شده",
+    "id": "minecraft:petrified_oak_slab"
+  },
+  {
+    "row": 627,
+    "en": "Piglin Head",
+    "fa": "سر پيگلين",
+    "id": "minecraft:piglin_head"
+  },
+  {
+    "row": 628,
+    "en": "Pink Banner",
+    "fa": "پرچم صورتی",
+    "id": "minecraft:pink_banner"
+  },
+  {
+    "row": 629,
+    "en": "Pink Bed",
+    "fa": "تخت صورتی",
+    "id": "minecraft:pink_bed"
+  },
+  {
+    "row": 630,
+    "en": "Pink Candle",
+    "fa": "شمع صورتی",
+    "id": "minecraft:pink_candle"
+  },
+  {
+    "row": 631,
+    "en": "Pink Carpet",
+    "fa": "فرش صورتی",
+    "id": "minecraft:pink_carpet"
+  },
+  {
+    "row": 632,
+    "en": "Pink Concrete",
+    "fa": "بتن صورتی",
+    "id": "minecraft:pink_concrete"
+  },
+  {
+    "row": 633,
+    "en": "Pink Concrete Powder",
+    "fa": "پودر بتن صورتی",
+    "id": "minecraft:pink_concrete_powder"
+  },
+  {
+    "row": 634,
+    "en": "Pink Petals",
+    "fa": "گلبرگ صورتی",
+    "id": "minecraft:pink_petals"
+  },
+  {
+    "row": 635,
+    "en": "Pink Glazed Terracotta",
+    "fa": "سفال لعاب داده شده صورتی",
+    "id": "minecraft:pink_glazed_terracotta"
+  },
+  {
+    "row": 636,
+    "en": "Pink Shulker Box",
+    "fa": "جعبه صورتی شالکر",
+    "id": "minecraft:pink_shulker_box"
+  },
+  {
+    "row": 637,
+    "en": "Pink Stained Glass",
+    "fa": "شيشه صورتی رنگ",
+    "id": "minecraft:pink_stained_glass"
+  },
+  {
+    "row": 638,
+    "en": "Pink Stained Glass Pane",
+    "fa": "شيشه پنجره صورتی رنگ",
+    "id": "minecraft:pink_stained_glass_pane"
+  },
+  {
+    "row": 639,
+    "en": "Pink Terracotta",
+    "fa": "سفال صورتی",
+    "id": "minecraft:pink_terracotta"
+  },
+  {
+    "row": 640,
+    "en": "Pink Tulip",
+    "fa": "گل لاله صورتی",
+    "id": "minecraft:pink_tulip"
+  },
+  {
+    "row": 641,
+    "en": "Pink Wool",
+    "fa": "پشم صورتي",
+    "id": "minecraft:pink_wool"
+  },
+  {
+    "row": 642,
+    "en": "Pitcher Crop",
+    "fa": "شاخه گياه کوزه‌دار",
+    "id": "minecraft:pitcher_crop"
+  },
+  {
+    "row": 643,
+    "en": "Pitcher Plant",
+    "fa": "گياه کوزه‌دار",
+    "id": "minecraft:pitcher_plant"
+  },
+  {
+    "row": 644,
+    "en": "Piston",
+    "fa": "پيستون",
+    "id": "minecraft:piston"
+  },
+  {
+    "row": 645,
+    "en": "Player Head",
+    "fa": "سر بازيکن",
+    "id": "minecraft:player_head"
+  },
+  {
+    "row": 646,
+    "en": "Podzol",
+    "fa": "گياخاک",
+    "id": "minecraft:podzol"
+  },
+  {
+    "row": 647,
+    "en": "Pointed Dripstone",
+    "fa": "چکنده‌سنگ جهت‌دار",
+    "id": "minecraft:pointed_dripstone"
+  },
+  {
+    "row": 648,
+    "en": "Polished Andesite",
+    "fa": "آندزيت صيقلی",
+    "id": "minecraft:polished_andesite"
+  },
+  {
+    "row": 649,
+    "en": "Polished Andesite Slab",
+    "fa": "نيمه آندزيت صيقلی",
+    "id": "minecraft:polished_andesite_slab"
+  },
+  {
+    "row": 650,
+    "en": "Polished Andesite Stairs",
+    "fa": "پله آندزيت صيقلی",
+    "id": "minecraft:polished_andesite_stairs"
+  },
+  {
+    "row": 651,
+    "en": "Polished Basalt",
+    "fa": "بازالت صيقلی",
+    "id": "minecraft:polished_basalt"
+  },
+  {
+    "row": 652,
+    "en": "Polished Blackstone",
+    "fa": "سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone"
+  },
+  {
+    "row": 653,
+    "en": "Polished Blackstone Brick Slab",
+    "fa": "نيمه آجر سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone_brick_slab"
+  },
+  {
+    "row": 654,
+    "en": "Polished Blackstone Brick Stairs",
+    "fa": "پله آجر سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone_brick_stairs"
+  },
+  {
+    "row": 655,
+    "en": "Polished Blackstone Brick Wall",
+    "fa": "ديوار آجر سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone_brick_wall"
+  },
+  {
+    "row": 656,
+    "en": "Polished Blackstone Bricks",
+    "fa": "آجر سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone_bricks"
+  },
+  {
+    "row": 657,
+    "en": "Polished Blackstone Button",
+    "fa": "دکمه‌ی سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone_button"
+  },
+  {
+    "row": 658,
+    "en": "Polished Blackstone Pressure Plate",
+    "fa": "صفحه فشاری سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone_pressure_plate"
+  },
+  {
+    "row": 659,
+    "en": "Polished Blackstone Slab",
+    "fa": "نيمه سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone_slab"
+  },
+  {
+    "row": 660,
+    "en": "Polished Blackstone Stairs",
+    "fa": "پله سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone_stairs"
+  },
+  {
+    "row": 661,
+    "en": "Polished Blackstone Wall",
+    "fa": "ديوار سياه‌سنگ صيقلی",
+    "id": "minecraft:polished_blackstone_wall"
+  },
+  {
+    "row": 662,
+    "en": "Polished Diorite",
+    "fa": "ديوريت صيقلی",
+    "id": "minecraft:polished_diorite"
+  },
+  {
+    "row": 663,
+    "en": "Polished Diorite Slab",
+    "fa": "نيمه ديوريت صيقلی",
+    "id": "minecraft:polished_diorite_slab"
+  },
+  {
+    "row": 664,
+    "en": "Polished Diorite Stairs",
+    "fa": "پله ديوريت صيقلی",
+    "id": "minecraft:polished_diorite_stairs"
+  },
+  {
+    "row": 665,
+    "en": "Polished Granite",
+    "fa": "گرانيت صيقلی",
+    "id": "minecraft:polished_granite"
+  },
+  {
+    "row": 666,
+    "en": "Polished Granite Slab",
+    "fa": "نيمه گرانيت صيقلی",
+    "id": "minecraft:polished_granite_slab"
+  },
+  {
+    "row": 667,
+    "en": "Polished Granite Stairs",
+    "fa": "پله گرانيت صيقلی",
+    "id": "minecraft:polished_granite_stairs"
+  },
+  {
+    "row": 668,
+    "en": "Polished Deepslate",
+    "fa": "سنگ عميق صيقلی",
+    "id": "minecraft:polished_deepslate"
+  },
+  {
+    "row": 669,
+    "en": "Polished Deepslate Slab",
+    "fa": "نيمه سنگ عميق صيقلی",
+    "id": "minecraft:polished_deepslate_slab"
+  },
+  {
+    "row": 670,
+    "en": "Polished Deepslate Stairs",
+    "fa": "پله سنگ عميق صيقلی",
+    "id": "minecraft:polished_deepslate_stairs"
+  },
+  {
+    "row": 671,
+    "en": "Polished Deepslate Wall",
+    "fa": "ديوار سنگ عميق صيقلی",
+    "id": "minecraft:polished_deepslate_wall"
+  },
+  {
+    "row": 672,
+    "en": "Polished Tuff",
+    "fa": "سنگ خاکستر صيقلی",
+    "id": "minecraft:polished_tuff"
+  },
+  {
+    "row": 673,
+    "en": "Polished Tuff Slab",
+    "fa": "نيمه سنگ خاکستر صيقلی",
+    "id": "minecraft:polished_tuff_slab"
+  },
+  {
+    "row": 674,
+    "en": "Polished Tuff Stairs",
+    "fa": "پله سنگ خاکستر صيقلی",
+    "id": "minecraft:polished_tuff_stairs"
+  },
+  {
+    "row": 675,
+    "en": "Polished Tuff Wall",
+    "fa": "ديوار سنگ خاکستر صيقلی",
+    "id": "minecraft:polished_tuff_wall"
+  },
+  {
+    "row": 676,
+    "en": "Poppy",
+    "fa": "گل شقايق",
+    "id": "minecraft:poppy"
+  },
+  {
+    "row": 677,
+    "en": "Potato",
+    "fa": "سیب زمینی",
+    "id": "minecraft:potato"
+  },
+  {
+    "row": 678,
+    "en": "Powder Snow",
+    "fa": "پودر برف",
+    "id": "minecraft:powder_snow"
+  },
+  {
+    "row": 679,
+    "en": "Powered Rail",
+    "fa": "ريل قدرتی",
+    "id": "minecraft:powered_rail"
+  },
+  {
+    "row": 680,
+    "en": "Prismarine",
+    "fa": "منشور دريايی",
+    "id": "minecraft:prismarine"
+  },
+  {
+    "row": 681,
+    "en": "Prismarine Brick Slab",
+    "fa": "تخته آجر منشور دريايی",
+    "id": "minecraft:prismarine_brick_slab"
+  },
+  {
+    "row": 682,
+    "en": "Prismarine Brick Stairs",
+    "fa": "پله آجر منشور دريايی",
+    "id": "minecraft:prismarine_brick_stairs"
+  },
+  {
+    "row": 683,
+    "en": "Prismarine Bricks",
+    "fa": "آجر منشور دريايی",
+    "id": "minecraft:prismarine_bricks"
+  },
+  {
+    "row": 684,
+    "en": "Prismarine Slab",
+    "fa": "تخته منشور دريايی",
+    "id": "minecraft:prismarine_slab"
+  },
+  {
+    "row": 685,
+    "en": "Prismarine Stairs",
+    "fa": "پله منشور دريايی",
+    "id": "minecraft:prismarine_stairs"
+  },
+  {
+    "row": 686,
+    "en": "Prismarine Wall",
+    "fa": "ديوار منشور دريايی",
+    "id": "minecraft:prismarine_wall"
+  },
+  {
+    "row": 687,
+    "en": "Pumpkin",
+    "fa": "کدوتنبل",
+    "id": "minecraft:pumpkin"
+  },
+  {
+    "row": 688,
+    "en": "Pumpkin Stem",
+    "fa": "ساقه کدو",
+    "id": "minecraft:pumpkin_stem"
+  },
+  {
+    "row": 689,
+    "en": "Purple Banner",
+    "fa": "پرچم بنفش",
+    "id": "minecraft:purple_banner"
+  },
+  {
+    "row": 690,
+    "en": "Purple Bed",
+    "fa": "تخت بنفش",
+    "id": "minecraft:purple_bed"
+  },
+  {
+    "row": 691,
+    "en": "Purple Candle",
+    "fa": "شمع بنفش",
+    "id": "minecraft:purple_candle"
+  },
+  {
+    "row": 692,
+    "en": "Purple Carpet",
+    "fa": "فرش بنفش",
+    "id": "minecraft:purple_carpet"
+  },
+  {
+    "row": 693,
+    "en": "Purple Concrete",
+    "fa": "بتن بنفش",
+    "id": "minecraft:purple_concrete"
+  },
+  {
+    "row": 694,
+    "en": "Purple Concrete Powder",
+    "fa": "پودر بتن بنفش",
+    "id": "minecraft:purple_concrete_powder"
+  },
+  {
+    "row": 695,
+    "en": "Purple Glazed Terracotta",
+    "fa": "سفال لعاب داده شده بنفش",
+    "id": "minecraft:purple_glazed_terracotta"
+  },
+  {
+    "row": 696,
+    "en": "Purple Shulker Box",
+    "fa": "جعبه بنفش شالکر",
+    "id": "minecraft:purple_shulker_box"
+  },
+  {
+    "row": 697,
+    "en": "Purple Stained Glass",
+    "fa": "شيشه بنفش رنگ",
+    "id": "minecraft:purple_stained_glass"
+  },
+  {
+    "row": 698,
+    "en": "Purple Stained Glass Pane",
+    "fa": "شيشه پنجره بنفش رنگ",
+    "id": "minecraft:purple_stained_glass_pane"
+  },
+  {
+    "row": 699,
+    "en": "Purple Terracotta",
+    "fa": "سفال بنفش",
+    "id": "minecraft:purple_terracotta"
+  },
+  {
+    "row": 700,
+    "en": "Purple Wool",
+    "fa": "پشم بنفش",
+    "id": "minecraft:purple_wool"
+  },
+  {
+    "row": 701,
+    "en": "Purpur Block",
+    "fa": "بلوک کبود",
+    "id": "minecraft:purpur_block"
+  },
+  {
+    "row": 702,
+    "en": "Purpur Pillar",
+    "fa": "بلوک ستون کبود",
+    "id": "minecraft:purpur_pillar"
+  },
+  {
+    "row": 703,
+    "en": "Purpur Slab",
+    "fa": "قطعه نيمه کبود",
+    "id": "minecraft:purpur_slab"
+  },
+  {
+    "row": 704,
+    "en": "Purpur Stairs",
+    "fa": "پله کبود",
+    "id": "minecraft:purpur_stairs"
+  },
+  {
+    "row": 705,
+    "en": "Quartz Bricks",
+    "fa": "آجر کوارتزی",
+    "id": "minecraft:quartz_bricks"
+  },
+  {
+    "row": 706,
+    "en": "Quartz Pillar",
+    "fa": "ستون کوارتز",
+    "id": "minecraft:quartz_pillar"
+  },
+  {
+    "row": 707,
+    "en": "Quartz Slab",
+    "fa": "نيمه بلوک کوارتز",
+    "id": "minecraft:quartz_slab"
+  },
+  {
+    "row": 708,
+    "en": "Quartz Stairs",
+    "fa": "پله کوارتز",
+    "id": "minecraft:quartz_stairs"
+  },
+  {
+    "row": 709,
+    "en": "Rail",
+    "fa": "ريل",
+    "id": "minecraft:rail"
+  },
+  {
+    "row": 710,
+    "en": "Red Banner",
+    "fa": "پرچم قرمز",
+    "id": "minecraft:red_banner"
+  },
+  {
+    "row": 711,
+    "en": "Red Bed",
+    "fa": "تخت قرمز",
+    "id": "minecraft:red_bed"
+  },
+  {
+    "row": 712,
+    "en": "Red Candle",
+    "fa": "شمع قرمز",
+    "id": "minecraft:red_candle"
+  },
+  {
+    "row": 713,
+    "en": "Red Carpet",
+    "fa": "فرش قرمز",
+    "id": "minecraft:red_carpet"
+  },
+  {
+    "row": 714,
+    "en": "Red Concrete",
+    "fa": "بتن قرمز",
+    "id": "minecraft:red_concrete"
+  },
+  {
+    "row": 715,
+    "en": "Red Concrete Powder",
+    "fa": "پودر بتن قرمز",
+    "id": "minecraft:red_concrete_powder"
+  },
+  {
+    "row": 716,
+    "en": "Red Glazed Terracotta",
+    "fa": "سفال لعاب داده شده قرمز",
+    "id": "minecraft:red_glazed_terracotta"
+  },
+  {
+    "row": 717,
+    "en": "Red Mushroom",
+    "fa": "قارچ قرمز",
+    "id": "minecraft:red_mushroom"
+  },
+  {
+    "row": 718,
+    "en": "Red Mushroom Block",
+    "fa": "بلوک قارچ قرمز",
+    "id": "minecraft:red_mushroom_block"
+  },
+  {
+    "row": 719,
+    "en": "Red Nether Brick Slab",
+    "fa": "نيمه آجر ندری قرمز",
+    "id": "minecraft:red_nether_brick_slab"
+  },
+  {
+    "row": 720,
+    "en": "Red Nether Brick Stairs",
+    "fa": "پله آجر ندری قرمز",
+    "id": "minecraft:red_nether_brick_stairs"
+  },
+  {
+    "row": 721,
+    "en": "Red Nether Brick Wall",
+    "fa": "ديوار آجر ندری قرمز",
+    "id": "minecraft:red_nether_brick_wall"
+  },
+  {
+    "row": 722,
+    "en": "Red Nether Bricks",
+    "fa": "آجر ندری قرمز",
+    "id": "minecraft:red_nether_bricks"
+  },
+  {
+    "row": 723,
+    "en": "Red Sand",
+    "fa": "ماسه قرمز",
+    "id": "minecraft:red_sand"
+  },
+  {
+    "row": 724,
+    "en": "Red Sandstone",
+    "fa": "ماسه سنگ قرمز",
+    "id": "minecraft:red_sandstone"
+  },
+  {
+    "row": 725,
+    "en": "Red Sandstone Slab",
+    "fa": "نيمه ماسه سنگ قرمز",
+    "id": "minecraft:red_sandstone_slab"
+  },
+  {
+    "row": 726,
+    "en": "Red Sandstone Stairs",
+    "fa": "پله ماسه سنگ قرمز",
+    "id": "minecraft:red_sandstone_stairs"
+  },
+  {
+    "row": 727,
+    "en": "Red Sandstone Wall",
+    "fa": "ديوار ماسه سنگ قرمز",
+    "id": "minecraft:red_sandstone_wall"
+  },
+  {
+    "row": 728,
+    "en": "Red Shulker Box",
+    "fa": "جعبه قرمز شالکر",
+    "id": "minecraft:red_shulker_box"
+  },
+  {
+    "row": 729,
+    "en": "Red Stained Glass",
+    "fa": "شيشه قرمز رنگ",
+    "id": "minecraft:red_stained_glass"
+  },
+  {
+    "row": 730,
+    "en": "Red Stained Glass Pane",
+    "fa": "شيشه پنجره قرمز رنگ",
+    "id": "minecraft:red_stained_glass_pane"
+  },
+  {
+    "row": 731,
+    "en": "Red Terracotta",
+    "fa": "سفال قرمز",
+    "id": "minecraft:red_terracotta"
+  },
+  {
+    "row": 732,
+    "en": "Red Tulip",
+    "fa": "گل لاله قرمز",
+    "id": "minecraft:red_tulip"
+  },
+  {
+    "row": 733,
+    "en": "Red Wool",
+    "fa": "پشم قرمز",
+    "id": "minecraft:red_wool"
+  },
+  {
+    "row": 734,
+    "en": "Redstone Comparator",
+    "fa": "مقايسه‌گر ردستوني",
+    "id": "minecraft:comparator"
+  },
+  {
+    "row": 735,
+    "en": "Redstone Lamp",
+    "fa": "لامپ ردستونی",
+    "id": "minecraft:redstone_lamp"
+  },
+  {
+    "row": 736,
+    "en": "Redstone Ore",
+    "fa": "سنگ معدن ردستون",
+    "id": "minecraft:redstone_ore"
+  },
+  {
+    "row": 737,
+    "en": "Redstone Repeater",
+    "fa": "تکرارکننده ردستوني",
+    "id": "minecraft:repeater"
+  },
+  {
+    "row": 738,
+    "en": "Redstone Torch",
+    "fa": "مشعل ردستونی",
+    "id": "minecraft:redstone_torch"
+  },
+  {
+    "row": 739,
+    "en": "Redstone Wire",
+    "fa": "پودر ردستون",
+    "id": "minecraft:redstone_wire"
+  },
+  {
+    "row": 740,
+    "en": "Reinforced Deepslate",
+    "fa": "سنگ عميق مستحکم",
+    "id": "minecraft:reinforced_deepslate"
+  },
+  {
+    "row": 741,
+    "en": "Repeating Command Block",
+    "fa": "بلاک فرمان تکرار کننده",
+    "id": "minecraft:repeating_command_block"
+  },
+  {
+    "row": 742,
+    "en": "Respawn Anchor",
+    "fa": "پايه احضار مجدد",
+    "id": "minecraft:respawn_anchor"
+  },
+  {
+    "row": 743,
+    "en": "Resin Clump",
+    "fa": "قپه صمغ",
+    "id": "minecraft:resin_clump"
+  },
+  {
+    "row": 744,
+    "en": "Resin Bricks",
+    "fa": "آجر صمغ",
+    "id": "minecraft:resin_bricks"
+  },
+  {
+    "row": 745,
+    "en": "Resin Brick Slab",
+    "fa": "نيمه آجر صمغ",
+    "id": "minecraft:resin_brick_slab"
+  },
+  {
+    "row": 746,
+    "en": "Resin Brick Stairs",
+    "fa": "پله آجر صمغ",
+    "id": "minecraft:resin_brick_stairs"
+  },
+  {
+    "row": 747,
+    "en": "Rooted Dirt",
+    "fa": "خاک ريشه‌دار",
+    "id": "minecraft:rooted_dirt"
+  },
+  {
+    "row": 748,
+    "en": "Rose Bush",
+    "fa": "بوته رز",
+    "id": "minecraft:rose_bush"
+  },
+  {
+    "row": 749,
+    "en": "Sand",
+    "fa": "ماسه",
+    "id": "minecraft:sand"
+  },
+  {
+    "row": 750,
+    "en": "Sandstone",
+    "fa": "ماسه سنگ",
+    "id": "minecraft:sandstone"
+  },
+  {
+    "row": 751,
+    "en": "Sandstone Slab",
+    "fa": "نيمه ماسه سنگ",
+    "id": "minecraft:sandstone_slab"
+  },
+  {
+    "row": 752,
+    "en": "Sandstone Stairs",
+    "fa": "پله ماسه سنگي",
+    "id": "minecraft:sandstone_stairs"
+  },
+  {
+    "row": 753,
+    "en": "Sandstone Wall",
+    "fa": "ديوار ماسه سنگي",
+    "id": "minecraft:sandstone_wall"
+  },
+  {
+    "row": 754,
+    "en": "Scaffolding",
+    "fa": "داربست",
+    "id": "minecraft:scaffolding"
+  },
+  {
+    "row": 755,
+    "en": "Sculk",
+    "fa": "اسکالک",
+    "id": "minecraft:sculk"
+  },
+  {
+    "row": 756,
+    "en": "Sculk Catalyst",
+    "fa": "کاتالیزور اسکالک",
+    "id": "minecraft:sculk_catalyst"
+  },
+  {
+    "row": 757,
+    "en": "Sculk Sensor",
+    "fa": "حسگر اسکالک",
+    "id": "minecraft:sculk_sensor"
+  },
+  {
+    "row": 758,
+    "en": "Sculk Shrieker",
+    "fa": "جیغ‌کش اسکالک",
+    "id": "minecraft:sculk_shrieker"
+  },
+  {
+    "row": 759,
+    "en": "Sculk Vein",
+    "fa": "رگ اسکالک",
+    "id": "minecraft:sculk_vein"
+  },
+  {
+    "row": 760,
+    "en": "Sea Lantern",
+    "fa": "فانوس دريايی",
+    "id": "minecraft:sea_lantern"
+  },
+  {
+    "row": 761,
+    "en": "Sea Pickle",
+    "fa": "خیارشور دريايی",
+    "id": "minecraft:sea_pickle"
+  },
+  {
+    "row": 762,
+    "en": "Seagrass",
+    "fa": "علف دريايی",
+    "id": "minecraft:seagrass"
+  },
+  {
+    "row": 763,
+    "en": "Shroomlight",
+    "fa": "چراغ قارچی",
+    "id": "minecraft:shroomlight"
+  },
+  {
+    "row": 764,
+    "en": "Shulker Box",
+    "fa": "جعبه شالکر",
+    "id": "minecraft:shulker_box"
+  },
+  {
+    "row": 765,
+    "en": "Skeleton Skull",
+    "fa": "جمجمه اسکلت",
+    "id": "minecraft:skeleton_skull"
+  },
+  {
+    "row": 766,
+    "en": "Slime Block",
+    "fa": "بلوک لجن",
+    "id": "minecraft:slime_block"
+  },
+  {
+    "row": 767,
+    "en": "Small Amethyst Bud",
+    "fa": "جوانه کوچک ياقوت ارغوانی",
+    "id": "minecraft:small_amethyst_bud"
+  },
+  {
+    "row": 768,
+    "en": "Small Dripleaf",
+    "fa": "چکه‌برگ کوچک",
+    "id": "minecraft:small_dripleaf"
+  },
+  {
+    "row": 769,
+    "en": "Smithing Table",
+    "fa": "ميز آهنگری",
+    "id": "minecraft:smithing_table"
+  },
+  {
+    "row": 770,
+    "en": "Smoker",
+    "fa": "اسموکر",
+    "id": "minecraft:smoker"
+  },
+  {
+    "row": 771,
+    "en": "Smooth Basalt",
+    "fa": "بازالت صاف",
+    "id": "minecraft:smooth_basalt"
+  },
+  {
+    "row": 772,
+    "en": "Smooth Quartz Block",
+    "fa": "بلوک کوارتز صاف",
+    "id": "minecraft:smooth_quartz"
+  },
+  {
+    "row": 773,
+    "en": "Smooth Quartz Slab",
+    "fa": "نيمه بلوک کوارتز صاف",
+    "id": "minecraft:smooth_quartz_slab"
+  },
+  {
+    "row": 774,
+    "en": "Smooth Quartz Stairs",
+    "fa": "پله کوارتز صاف",
+    "id": "minecraft:smooth_quartz_stairs"
+  },
+  {
+    "row": 775,
+    "en": "Smooth Red Sandstone",
+    "fa": "ماسه سنگ قرمز صاف",
+    "id": "minecraft:smooth_red_sandstone"
+  },
+  {
+    "row": 776,
+    "en": "Smooth Red Sandstone Slab",
+    "fa": "نيمه ماسه سنگ قرمز صاف",
+    "id": "minecraft:smooth_red_sandstone_slab"
+  },
+  {
+    "row": 777,
+    "en": "Smooth Red Sandstone Stairs",
+    "fa": "پله ماسه سنگ قرمز صاف",
+    "id": "minecraft:smooth_red_sandstone_stairs"
+  },
+  {
+    "row": 778,
+    "en": "Smooth Sandstone",
+    "fa": "ماسه سنگ صاف",
+    "id": "minecraft:smooth_sandstone"
+  },
+  {
+    "row": 779,
+    "en": "Smooth Sandstone Slab",
+    "fa": "نيمه ماسه سنگ صاف",
+    "id": "minecraft:smooth_sandstone_slab"
+  },
+  {
+    "row": 780,
+    "en": "Smooth Sandstone Stairs",
+    "fa": "پله ماسه سنگ صاف",
+    "id": "minecraft:smooth_sandstone_stairs"
+  },
+  {
+    "row": 781,
+    "en": "Smooth Stone",
+    "fa": "سنگ صاف",
+    "id": "minecraft:smooth_stone"
+  },
+  {
+    "row": 782,
+    "en": "Smooth Stone Slab",
+    "fa": "نيمه سنگ صاف",
+    "id": "minecraft:smooth_stone_slab"
+  },
+  {
+    "row": 783,
+    "en": "Sniffer Egg",
+    "fa": "تخم بويشگر",
+    "id": "minecraft:sniffer_egg"
+  },
+  {
+    "row": 784,
+    "en": "Snow",
+    "fa": "برف",
+    "id": "minecraft:snow"
+  },
+  {
+    "row": 785,
+    "en": "Snow Block",
+    "fa": "بلوک برف",
+    "id": "minecraft:snow_block"
+  },
+  {
+    "row": 786,
+    "en": "Soul Campfire",
+    "fa": "کنده‌آتش ارواح",
+    "id": "minecraft:soul_campfire"
+  },
+  {
+    "row": 787,
+    "en": "Soul Fire",
+    "fa": "آتش ارواح",
+    "id": "minecraft:soul_fire"
+  },
+  {
+    "row": 788,
+    "en": "Soul Lantern",
+    "fa": "فانوس ارواح",
+    "id": "minecraft:soul_lantern"
+  },
+  {
+    "row": 789,
+    "en": "Soul Sand",
+    "fa": "شن ارواح",
+    "id": "minecraft:soul_sand"
+  },
+  {
+    "row": 790,
+    "en": "Soul Soil",
+    "fa": "خاک ارواح",
+    "id": "minecraft:soul_soil"
+  },
+  {
+    "row": 791,
+    "en": "Soul Torch",
+    "fa": "مشعل ارواح",
+    "id": "minecraft:soul_torch"
+  },
+  {
+    "row": 792,
+    "en": "Sponge",
+    "fa": "اسفنج",
+    "id": "minecraft:sponge"
+  },
+  {
+    "row": 793,
+    "en": "Spore Blossom",
+    "fa": "شکوفه هاگ",
+    "id": "minecraft:spore_blossom"
+  },
+  {
+    "row": 794,
+    "en": "Spruce Button",
+    "fa": "دکمه کاج",
+    "id": "minecraft:spruce_button"
+  },
+  {
+    "row": 795,
+    "en": "Spruce Door",
+    "fa": "درب کاج",
+    "id": "minecraft:spruce_door"
+  },
+  {
+    "row": 796,
+    "en": "Spruce Fence",
+    "fa": "نرده کاج",
+    "id": "minecraft:spruce_fence"
+  },
+  {
+    "row": 797,
+    "en": "Spruce Fence Gate",
+    "fa": "درب نرده کاج",
+    "id": "minecraft:spruce_fence_gate"
+  },
+  {
+    "row": 798,
+    "en": "Spruce Hanging Sign",
+    "fa": "تابلو آويزان چوب کاج",
+    "id": "minecraft:spruce_hanging_sign"
+  },
+  {
+    "row": 799,
+    "en": "Spruce Leaves",
+    "fa": "برگ صنوبر",
+    "id": "minecraft:spruce_leaves"
+  },
+  {
+    "row": 800,
+    "en": "Spruce Log",
+    "fa": "تنه درخت کاج",
+    "id": "minecraft:spruce_log"
+  },
+  {
+    "row": 801,
+    "en": "Spruce Planks",
+    "fa": "الوار کاج",
+    "id": "minecraft:spruce_planks"
+  },
+  {
+    "row": 802,
+    "en": "Spruce Pressure Plate",
+    "fa": "صفحه فشاری کاج",
+    "id": "minecraft:spruce_pressure_plate"
+  },
+  {
+    "row": 803,
+    "en": "Spruce Sapling",
+    "fa": "نهال درخت صنوبر",
+    "id": "minecraft:spruce_sapling"
+  },
+  {
+    "row": 804,
+    "en": "Spruce Shelf",
+    "fa": "قفسه کتاب کاج",
+    "id": "minecraft:spruce_shelf"
+  },
+  {
+    "row": 805,
+    "en": "Spruce Sign",
+    "fa": "تابلو چوب کاج",
+    "id": "minecraft:spruce_sign"
+  },
+  {
+    "row": 806,
+    "en": "Spruce Slab",
+    "fa": "تخته کاج",
+    "id": "minecraft:spruce_slab"
+  },
+  {
+    "row": 807,
+    "en": "Spruce Stairs",
+    "fa": "پله کاج",
+    "id": "minecraft:spruce_stairs"
+  },
+  {
+    "row": 808,
+    "en": "Spruce Trapdoor",
+    "fa": "دريچه‌ی کاج",
+    "id": "minecraft:spruce_trapdoor"
+  },
+  {
+    "row": 809,
+    "en": "Spruce Wood",
+    "fa": "چوب صنوبر",
+    "id": "minecraft:spruce_wood"
+  },
+  {
+    "row": 810,
+    "en": "Sticky Piston",
+    "fa": "پيستون چسبناک",
+    "id": "minecraft:sticky_piston"
+  },
+  {
+    "row": 811,
+    "en": "Stone",
+    "fa": "سنگ",
+    "id": "minecraft:stone"
+  },
+  {
+    "row": 812,
+    "en": "Stone Brick Slab",
+    "fa": "نيمه آجرسنگ",
+    "id": "minecraft:stone_brick_slab"
+  },
+  {
+    "row": 813,
+    "en": "Stone Brick Stairs",
+    "fa": "پله آجرسنگ",
+    "id": "minecraft:stone_brick_stairs"
+  },
+  {
+    "row": 814,
+    "en": "Stone Brick Wall",
+    "fa": "ديوار آجرسنگ",
+    "id": "minecraft:stone_brick_wall"
+  },
+  {
+    "row": 815,
+    "en": "Stone Bricks",
+    "fa": "آجرسنگ",
+    "id": "minecraft:stone_bricks"
+  },
+  {
+    "row": 816,
+    "en": "Stone Button",
+    "fa": "دکمه سنگی",
+    "id": "minecraft:stone_button"
+  },
+  {
+    "row": 817,
+    "en": "Stone Pressure Plate",
+    "fa": "صفحه فشاری سنگی",
+    "id": "minecraft:stone_pressure_plate"
+  },
+  {
+    "row": 818,
+    "en": "Stone Slab",
+    "fa": "نيمه سنگ",
+    "id": "minecraft:stone_slab"
+  },
+  {
+    "row": 819,
+    "en": "Stone Stairs",
+    "fa": "پله سنگی",
+    "id": "minecraft:stone_stairs"
+  },
+  {
+    "row": 820,
+    "en": "Stonecutter",
+    "fa": "سنگ تراش",
+    "id": "minecraft:stonecutter"
+  },
+  {
+    "row": 821,
+    "en": "Stripped Acacia Log",
+    "fa": "تنه برهنه اقاقيا",
+    "id": "minecraft:stripped_acacia_log"
+  },
+  {
+    "row": 822,
+    "en": "Stripped Acacia Wood",
+    "fa": "چوب برهنه اقاقيا",
+    "id": "minecraft:stripped_acacia_wood"
+  },
+  {
+    "row": 823,
+    "en": "Stripped Birch Log",
+    "fa": "تنه برهنه توس",
+    "id": "minecraft:stripped_birch_log"
+  },
+  {
+    "row": 824,
+    "en": "Stripped Birch Wood",
+    "fa": "چوب برهنه توس",
+    "id": "minecraft:stripped_birch_wood"
+  },
+  {
+    "row": 825,
+    "en": "Stripped Cherry Log",
+    "fa": "تنه درخت گيلاس برهنه",
+    "id": "minecraft:stripped_cherry_log"
+  },
+  {
+    "row": 826,
+    "en": "Stripped Cherry Wood",
+    "fa": "چوب درخت گيلاس برهنه",
+    "id": "minecraft:stripped_cherry_wood"
+  },
+  {
+    "row": 827,
+    "en": "Stripped Crimson Hyphae",
+    "fa": "چوب برهنه کريمسون",
+    "id": "minecraft:stripped_crimson_hyphae"
+  },
+  {
+    "row": 828,
+    "en": "Stripped Crimson Stem",
+    "fa": "تنه برهنه کريمسون",
+    "id": "minecraft:stripped_crimson_stem"
+  },
+  {
+    "row": 829,
+    "en": "Stripped Dark Oak Log",
+    "fa": "تنه برهنه بلوط تيره",
+    "id": "minecraft:stripped_dark_oak_log"
+  },
+  {
+    "row": 830,
+    "en": "Stripped Dark Oak Wood",
+    "fa": "چوب برهنه بلوط سياه",
+    "id": "minecraft:stripped_dark_oak_wood"
+  },
+  {
+    "row": 831,
+    "en": "Stripped Jungle Log",
+    "fa": "تنه برهنه جنگلی",
+    "id": "minecraft:stripped_jungle_log"
+  },
+  {
+    "row": 832,
+    "en": "Stripped Jungle Wood",
+    "fa": "چوب برهنه جنگلی",
+    "id": "minecraft:stripped_jungle_wood"
+  },
+  {
+    "row": 833,
+    "en": "Stripped Mangrove Log",
+    "fa": "تنه درخت حرا برهنه",
+    "id": "minecraft:stripped_mangrove_log"
+  },
+  {
+    "row": 834,
+    "en": "Stripped Mangrove Wood",
+    "fa": "چوب درخت حرا برهنه",
+    "id": "minecraft:stripped_mangrove_wood"
+  },
+  {
+    "row": 835,
+    "en": "Stripped Oak Log",
+    "fa": "تنه برهنه بلوط",
+    "id": "minecraft:stripped_oak_log"
+  },
+  {
+    "row": 836,
+    "en": "Stripped Oak Wood",
+    "fa": "چوب برهنه بلوط",
+    "id": "minecraft:stripped_oak_wood"
+  },
+  {
+    "row": 837,
+    "en": "Stripped Pale Oak Log",
+    "fa": "تنه درخت بلوط کمرنگ برهنه",
+    "id": "minecraft:stripped_pale_oak_log"
+  },
+  {
+    "row": 838,
+    "en": "Stripped Spruce Log",
+    "fa": "تنه برهنه کاج",
+    "id": "minecraft:stripped_spruce_log"
+  },
+  {
+    "row": 839,
+    "en": "Stripped Spruce Wood",
+    "fa": "چوب برهنه کاج",
+    "id": "minecraft:stripped_spruce_wood"
+  },
+  {
+    "row": 840,
+    "en": "Stripped Warped Hyphae",
+    "fa": "چوب برهنه پیچ‌خورده",
+    "id": "minecraft:stripped_warped_hyphae"
+  },
+  {
+    "row": 841,
+    "en": "Stripped Warped Stem",
+    "fa": "تنه برهنه پيچ خورده",
+    "id": "minecraft:stripped_warped_stem"
+  },
+  {
+    "row": 842,
+    "en": "Structure Block",
+    "fa": "ساختار بلوک",
+    "id": "minecraft:structure_block"
+  },
+  {
+    "row": 843,
+    "en": "Structure Void",
+    "fa": "ساختار خالی",
+    "id": "minecraft:structure_void"
+  },
+  {
+    "row": 844,
+    "en": "Sugar Cane",
+    "fa": "نیشکر",
+    "id": "minecraft:sugar_cane"
+  },
+  {
+    "row": 845,
+    "en": "Sunflower",
+    "fa": "گل آفتابگردان",
+    "id": "minecraft:sunflower"
+  },
+  {
+    "row": 846,
+    "en": "Suspicious Gravel",
+    "fa": "ريگ مشکوک",
+    "id": "minecraft:suspicious_gravel"
+  },
+  {
+    "row": 847,
+    "en": "Suspicious Sand",
+    "fa": "ماسه مشکوک",
+    "id": "minecraft:suspicious_sand"
+  },
+  {
+    "row": 848,
+    "en": "Sweet Berry Bush",
+    "fa": "بوته توت شيرين",
+    "id": "minecraft:sweet_berry_bush"
+  },
+  {
+    "row": 849,
+    "en": "Tall Grass",
+    "fa": "علف بلند",
+    "id": "minecraft:tall_grass"
+  },
+  {
+    "row": 850,
+    "en": "Tall Seagrass",
+    "fa": "علف دريايی بلند",
+    "id": "minecraft:tall_seagrass"
+  },
+  {
+    "row": 851,
+    "en": "Target",
+    "fa": "هدف",
+    "id": "minecraft:target"
+  },
+  {
+    "row": 852,
+    "en": "Terracotta",
+    "fa": "سفال",
+    "id": "minecraft:terracotta"
+  },
+  {
+    "row": 853,
+    "en": "Tinted Glass",
+    "fa": "شيشه دودی",
+    "id": "minecraft:tinted_glass"
+  },
+  {
+    "row": 854,
+    "en": "TNT",
+    "fa": "تي ان تي",
+    "id": "minecraft:tnt"
+  },
+  {
+    "row": 855,
+    "en": "Torch",
+    "fa": "مشعل",
+    "id": "minecraft:torch"
+  },
+  {
+    "row": 856,
+    "en": "Torchflower",
+    "fa": "گل مشعلی",
+    "id": "minecraft:torchflower"
+  },
+  {
+    "row": 857,
+    "en": "Torchflower Crop",
+    "fa": "بوته گل مشعلی",
+    "id": "minecraft:torchflower_crop"
+  },
+  {
+    "row": 858,
+    "en": "Trapped Chest",
+    "fa": "صندوقچه تله گذاري",
+    "id": "minecraft:trapped_chest"
+  },
+  {
+    "row": 859,
+    "en": "Trial Spawner",
+    "fa": "احضار کننده آزمايشگر",
+    "id": "minecraft:trial_spawner"
+  },
+  {
+    "row": 860,
+    "en": "Tripwire",
+    "fa": "نخ تله",
+    "id": "minecraft:tripwire"
+  },
+  {
+    "row": 861,
+    "en": "Tripwire Hook",
+    "fa": "گیره تله نخی",
+    "id": "minecraft:tripwire_hook"
+  },
+  {
+    "row": 862,
+    "en": "Tube Coral",
+    "fa": "مرجان لوله‌ای",
+    "id": "minecraft:tube_coral"
+  },
+  {
+    "row": 863,
+    "en": "Tube Coral Block",
+    "fa": "بلوک مرجان لوله‌ای",
+    "id": "minecraft:tube_coral_block"
+  },
+  {
+    "row": 864,
+    "en": "Tube Coral Fan",
+    "fa": "لوله ی بادبزن مرجانی",
+    "id": "minecraft:tube_coral_fan"
+  },
+  {
+    "row": 865,
+    "en": "Tuff",
+    "fa": "سنگ خاکستر",
+    "id": "minecraft:tuff"
+  },
+  {
+    "row": 866,
+    "en": "Tuff Brick Slab",
+    "fa": "نيمه آجرسنگ خاکستر",
+    "id": "minecraft:tuff_brick_slab"
+  },
+  {
+    "row": 867,
+    "en": "Tuff Brick Stairs",
+    "fa": "پله آجرسنگ خاکستر",
+    "id": "minecraft:tuff_brick_stairs"
+  },
+  {
+    "row": 868,
+    "en": "Tuff Brick Wall",
+    "fa": "ديوار آجرسنگ خاکستر",
+    "id": "minecraft:tuff_brick_wall"
+  },
+  {
+    "row": 869,
+    "en": "Tuff Bricks",
+    "fa": "آجرسنگ خاکستر",
+    "id": "minecraft:tuff_bricks"
+  },
+  {
+    "row": 870,
+    "en": "Tuff Slab",
+    "fa": "نيمه سنگ خاکستر",
+    "id": "minecraft:tuff_slab"
+  },
+  {
+    "row": 871,
+    "en": "Tuff Stairs",
+    "fa": "پله سنگ خاکستر",
+    "id": "minecraft:tuff_stairs"
+  },
+  {
+    "row": 872,
+    "en": "Tuff Wall",
+    "fa": "ديوار سنگ خاکستر",
+    "id": "minecraft:tuff_wall"
+  },
+  {
+    "row": 873,
+    "en": "Turtle Egg",
+    "fa": "تخم لاک پشت",
+    "id": "minecraft:turtle_egg"
+  },
+  {
+    "row": 874,
+    "en": "Twisting Vines",
+    "fa": "تاک های پيچنده",
+    "id": "minecraft:twisting_vines"
+  },
+  {
+    "row": 875,
+    "en": "Vault",
+    "fa": "گنجينه",
+    "id": "minecraft:vault"
+  },
+  {
+    "row": 876,
+    "en": "Verdant Froglight",
+    "fa": "نورباغه سبزفام",
+    "id": "minecraft:verdant_froglight"
+  },
+  {
+    "row": 877,
+    "en": "Vines",
+    "fa": "تاک ها",
+    "id": "minecraft:vine"
+  },
+  {
+    "row": 878,
+    "en": "Warped Button",
+    "fa": "دکمه‌ی پيچ‌خورده",
+    "id": "minecraft:warped_button"
+  },
+  {
+    "row": 879,
+    "en": "Warped Door",
+    "fa": "درب پيچ‌خورده",
+    "id": "minecraft:warped_door"
+  },
+  {
+    "row": 880,
+    "en": "Warped Fence",
+    "fa": "نرده پيچ‌خورده",
+    "id": "minecraft:warped_fence"
+  },
+  {
+    "row": 881,
+    "en": "Warped Fence Gate",
+    "fa": "درب نرده پيچ‌خورده",
+    "id": "minecraft:warped_fence_gate"
+  },
+  {
+    "row": 882,
+    "en": "Warped Fungus",
+    "fa": "قارچ پيچ‌خورده",
+    "id": "minecraft:warped_fungus"
+  },
+  {
+    "row": 883,
+    "en": "Warped Hanging Sign",
+    "fa": "تابلو آويزان چوب پیچ‌خورده",
+    "id": "minecraft:warped_hanging_sign"
+  },
+  {
+    "row": 884,
+    "en": "Warped Hyphae",
+    "fa": "سرشاخه پيچ‌خورده",
+    "id": "minecraft:warped_hyphae"
+  },
+  {
+    "row": 885,
+    "en": "Warped Nylium",
+    "fa": "نيليوم پيچ‌خورده",
+    "id": "minecraft:warped_nylium"
+  },
+  {
+    "row": 886,
+    "en": "Warped Planks",
+    "fa": "الوار پيچ‌خورده",
+    "id": "minecraft:warped_planks"
+  },
+  {
+    "row": 887,
+    "en": "Warped Pressure Plate",
+    "fa": "صفحه فشاری پيچ‌خورده",
+    "id": "minecraft:warped_pressure_plate"
+  },
+  {
+    "row": 888,
+    "en": "Warped Roots",
+    "fa": "ریشه های پيچ‌خورده",
+    "id": "minecraft:warped_roots"
+  },
+  {
+    "row": 889,
+    "en": "Warped Shelf",
+    "fa": "قفسه کتاب چوب پيچ خورده",
+    "id": "minecraft:warped_shelf"
+  },
+  {
+    "row": 890,
+    "en": "Warped Sign",
+    "fa": "تابلوی چوب پيچ‌خورده",
+    "id": "minecraft:warped_sign"
+  },
+  {
+    "row": 891,
+    "en": "Warped Slab",
+    "fa": "نيمه بلوک پيچ‌خورده",
+    "id": "minecraft:warped_slab"
+  },
+  {
+    "row": 892,
+    "en": "Warped Stairs",
+    "fa": "پله چوب پيچ‌خورده",
+    "id": "minecraft:warped_stairs"
+  },
+  {
+    "row": 893,
+    "en": "Warped Stem",
+    "fa": "ساقه پيچ‌خورده",
+    "id": "minecraft:warped_stem"
+  },
+  {
+    "row": 894,
+    "en": "Warped Trapdoor",
+    "fa": "دريچه‌ی پيچ‌خورده",
+    "id": "minecraft:warped_trapdoor"
+  },
+  {
+    "row": 895,
+    "en": "Warped Wart Block",
+    "fa": "بلوک زگيل پيچ‌خورده‌",
+    "id": "minecraft:warped_wart_block"
+  },
+  {
+    "row": 896,
+    "en": "Water",
+    "fa": "آب",
+    "id": "minecraft:water"
+  },
+  {
+    "row": 897,
+    "en": "Waxed Block of Copper",
+    "fa": "بلوک مس واکس شده",
+    "id": "minecraft:waxed_copper_block"
+  },
+  {
+    "row": 898,
+    "en": "Waxed Chiseled Copper",
+    "fa": "مس تراش خورده واکس زده",
+    "id": "minecraft:waxed_chiseled_copper"
+  },
+  {
+    "row": 899,
+    "en": "Waxed Copper Bulb",
+    "fa": "لامپ مس واکس زده",
+    "id": "minecraft:waxed_copper_bulb"
+  },
+  {
+    "row": 900,
+    "en": "Waxed Copper Door",
+    "fa": "درب مس واکس زده",
+    "id": "minecraft:waxed_copper_door"
+  },
+  {
+    "row": 901,
+    "en": "Waxed Copper Grate",
+    "fa": "قفس مس واکس زده",
+    "id": "minecraft:waxed_copper_grate"
+  },
+  {
+    "row": 902,
+    "en": "Waxed Copper Trapdoor",
+    "fa": "دريچه مس واکس زده",
+    "id": "minecraft:waxed_copper_trapdoor"
+  },
+  {
+    "row": 903,
+    "en": "Waxed Cut Copper",
+    "fa": "مس تراشیده شده و واکس شده",
+    "id": "minecraft:waxed_cut_copper"
+  },
+  {
+    "row": 904,
+    "en": "Waxed Cut Copper Slab",
+    "fa": "نيمه مس بریده واکس شده",
+    "id": "minecraft:waxed_cut_copper_slab"
+  },
+  {
+    "row": 905,
+    "en": "Waxed Cut Copper Stairs",
+    "fa": "پله مسی بریده شده واکس شده",
+    "id": "minecraft:waxed_cut_copper_stairs"
+  },
+  {
+    "row": 906,
+    "en": "Waxed Exposed Chiseled Copper",
+    "fa": "مس تراش خورده هوا ديده واکس زده",
+    "id": "minecraft:waxed_exposed_chiseled_copper"
+  },
+  {
+    "row": 907,
+    "en": "Waxed Exposed Copper",
+    "fa": "مس درمعرض هوا قرارگرفته واکس شده",
+    "id": "minecraft:waxed_exposed_copper"
+  },
+  {
+    "row": 908,
+    "en": "Waxed Exposed Copper Bulb",
+    "fa": "لامپ مس هوا ديده واکس زده",
+    "id": "minecraft:waxed_exposed_copper_bulb"
+  },
+  {
+    "row": 909,
+    "en": "Waxed Exposed Copper Door",
+    "fa": "درب مس هوا ديده واکس زده",
+    "id": "minecraft:waxed_exposed_copper_door"
+  },
+  {
+    "row": 910,
+    "en": "Waxed Exposed Copper Grate",
+    "fa": "قفس مس هوا ديده واکس زده",
+    "id": "minecraft:waxed_exposed_copper_grate"
+  },
+  {
+    "row": 911,
+    "en": "Waxed Exposed Copper Trapdoor",
+    "fa": "دريچه مس هوا ديده واکس زده",
+    "id": "minecraft:waxed_exposed_copper_trapdoor"
+  },
+  {
+    "row": 912,
+    "en": "Waxed Exposed Cut Copper",
+    "fa": "تکه مس درمعرض هوا قرارگرفته واکس شده",
+    "id": "minecraft:waxed_exposed_cut_copper"
+  },
+  {
+    "row": 913,
+    "en": "Waxed Exposed Cut Copper Slab",
+    "fa": "نيمه مس بریده درمعرض هوا قرارگرفته واکس شده",
+    "id": "minecraft:waxed_exposed_cut_copper_slab"
+  },
+  {
+    "row": 914,
+    "en": "Waxed Exposed Cut Copper Stairs",
+    "fa": "پله مس بریده درمعرض هوا قرارگرفته واکس شده",
+    "id": "minecraft:waxed_exposed_cut_copper_stairs"
+  },
+  {
+    "row": 915,
+    "en": "Waxed Oxidized Chiseled Copper",
+    "fa": "مس تراش خورده اکسيد شده واکس زده",
+    "id": "minecraft:waxed_oxidized_chiseled_copper"
+  },
+  {
+    "row": 916,
+    "en": "Waxed Oxidized Copper",
+    "fa": "مس واکس کشیده و اکسید شده",
+    "id": "minecraft:waxed_oxidized_copper"
+  },
+  {
+    "row": 917,
+    "en": "Waxed Oxidized Copper Bulb",
+    "fa": "لامپ مس اکسيد شده واکس زده",
+    "id": "minecraft:waxed_oxidized_copper_bulb"
+  },
+  {
+    "row": 918,
+    "en": "Waxed Oxidized Copper Door",
+    "fa": "درب مس اکسيد شده واکس زده",
+    "id": "minecraft:waxed_oxidized_copper_door"
+  },
+  {
+    "row": 919,
+    "en": "Waxed Oxidized Copper Grate",
+    "fa": "قفس مس اکسيد شده واکس زده",
+    "id": "minecraft:waxed_oxidized_copper_grate"
+  },
+  {
+    "row": 920,
+    "en": "Waxed Oxidized Copper Trapdoor",
+    "fa": "دريچه مس اکسيد شده واکس زده",
+    "id": "minecraft:waxed_oxidized_copper_trapdoor"
+  },
+  {
+    "row": 921,
+    "en": "Waxed Oxidized Cut Copper",
+    "fa": "تکه مس واکس کشیده اکسید شده",
+    "id": "minecraft:waxed_oxidized_cut_copper"
+  },
+  {
+    "row": 922,
+    "en": "Waxed Oxidized Cut Copper Slab",
+    "fa": "نيمه مس بریده واکس کشیده اکسید شده",
+    "id": "minecraft:waxed_oxidized_cut_copper_slab"
+  },
+  {
+    "row": 923,
+    "en": "Waxed Oxidized Cut Copper Stairs",
+    "fa": "پله مس بریده واکس کشیده اکسید شده",
+    "id": "minecraft:waxed_oxidized_cut_copper_stairs"
+  },
+  {
+    "row": 924,
+    "en": "Waxed Weathered Chiseled Copper",
+    "fa": "مس تراش خورده فرسوده واکس زده",
+    "id": "minecraft:waxed_weathered_chiseled_copper"
+  },
+  {
+    "row": 925,
+    "en": "Waxed Weathered Copper",
+    "fa": "مس هوازده واکس شده",
+    "id": "minecraft:waxed_weathered_copper"
+  },
+  {
+    "row": 926,
+    "en": "Waxed Weathered Copper Bulb",
+    "fa": "لامپ مس فرسوده واکس زده",
+    "id": "minecraft:waxed_weathered_copper_bulb"
+  },
+  {
+    "row": 927,
+    "en": "Waxed Weathered Copper Door",
+    "fa": "درب مس فرسوده واکس زده",
+    "id": "minecraft:waxed_weathered_copper_door"
+  },
+  {
+    "row": 928,
+    "en": "Waxed Weathered Copper Grate",
+    "fa": "قفس مس فرسوده واکس زده",
+    "id": "minecraft:waxed_weathered_copper_grate"
+  },
+  {
+    "row": 929,
+    "en": "Waxed Weathered Copper Trapdoor",
+    "fa": "دريچه مس فرسوده واکس زده",
+    "id": "minecraft:waxed_weathered_copper_trapdoor"
+  },
+  {
+    "row": 930,
+    "en": "Waxed Weathered Cut Copper",
+    "fa": "تکه مس هوازده واکس شده",
+    "id": "minecraft:waxed_weathered_cut_copper"
+  },
+  {
+    "row": 931,
+    "en": "Waxed Weathered Cut Copper Slab",
+    "fa": "نيمه مس بریده هوازده واکس شده",
+    "id": "minecraft:waxed_weathered_cut_copper_slab"
+  },
+  {
+    "row": 932,
+    "en": "Waxed Weathered Cut Copper Stairs",
+    "fa": "مس بریده پله ای هوازده واکس شده",
+    "id": "minecraft:waxed_weathered_cut_copper_stairs"
+  },
+  {
+    "row": 933,
+    "en": "Weathered Chiseled Copper",
+    "fa": "مس تراش خورده فرسوده",
+    "id": "minecraft:weathered_chiseled_copper"
+  },
+  {
+    "row": 934,
+    "en": "Weathered Copper",
+    "fa": "مس هوازده",
+    "id": "minecraft:weathered_copper"
+  },
+  {
+    "row": 935,
+    "en": "Weathered Copper Bulb",
+    "fa": "لامپ مس فرسوده",
+    "id": "minecraft:weathered_copper_bulb"
+  },
+  {
+    "row": 936,
+    "en": "Weathered Copper Chest",
+    "fa": "صندوقچه مس فرسوده",
+    "id": "minecraft:weathered_copper_chest"
+  },
+  {
+    "row": 937,
+    "en": "Weathered Copper Door",
+    "fa": "درب مس فرسوده",
+    "id": "minecraft:weathered_copper_door"
+  },
+  {
+    "row": 938,
+    "en": "Copper Golem Statue",
+    "fa": "مجسمه غول مسی فرسوده",
+    "id": "minecraft:weathered_copper_golem_statue"
+  },
+  {
+    "row": 939,
+    "en": "Weathered Copper Grate",
+    "fa": "قفس مس فرسوده",
+    "id": "minecraft:weathered_copper_grate"
+  },
+  {
+    "row": 940,
+    "en": "Weathered Copper Trapdoor",
+    "fa": "دريچه مس فرسوده",
+    "id": "minecraft:weathered_copper_trapdoor"
+  },
+  {
+    "row": 941,
+    "en": "Weathered Cut Copper",
+    "fa": "مس بریده هوازده",
+    "id": "minecraft:weathered_cut_copper"
+  },
+  {
+    "row": 942,
+    "en": "Weathered Cut Copper Slab",
+    "fa": "نيمه مس بریده هوازده",
+    "id": "minecraft:weathered_cut_copper_slab"
+  },
+  {
+    "row": 943,
+    "en": "Weathered Cut Copper Stairs",
+    "fa": "پله مس بریده شده هوازده",
+    "id": "minecraft:weathered_cut_copper_stairs"
+  },
+  {
+    "row": 944,
+    "en": "Weeping Vines",
+    "fa": "پيچک گریان",
+    "id": "minecraft:weeping_vines"
+  },
+  {
+    "row": 945,
+    "en": "Wet Sponge",
+    "fa": "اسفنج خيس",
+    "id": "minecraft:wet_sponge"
+  },
+  {
+    "row": 946,
+    "en": "Wheat Crops",
+    "fa": "خوشه گندم",
+    "id": "minecraft:wheat"
+  },
+  {
+    "row": 947,
+    "en": "White Banner",
+    "fa": "پرچم سفيد",
+    "id": "minecraft:white_banner"
+  },
+  {
+    "row": 948,
+    "en": "White Bed",
+    "fa": "تخت سفيد",
+    "id": "minecraft:white_bed"
+  },
+  {
+    "row": 949,
+    "en": "White Candle",
+    "fa": "شمع سفيد",
+    "id": "minecraft:white_candle"
+  },
+  {
+    "row": 950,
+    "en": "White Carpet",
+    "fa": "فرش سفيد",
+    "id": "minecraft:white_carpet"
+  },
+  {
+    "row": 951,
+    "en": "White Concrete",
+    "fa": "بتن سفيد",
+    "id": "minecraft:white_concrete"
+  },
+  {
+    "row": 952,
+    "en": "White Concrete Powder",
+    "fa": "پودر بتن سفيد",
+    "id": "minecraft:white_concrete_powder"
+  },
+  {
+    "row": 953,
+    "en": "White Glazed Terracotta",
+    "fa": "سفال لعاب داده شده سفيد",
+    "id": "minecraft:white_glazed_terracotta"
+  },
+  {
+    "row": 954,
+    "en": "White Shulker Box",
+    "fa": "جعبه سفيد شالکر",
+    "id": "minecraft:white_shulker_box"
+  },
+  {
+    "row": 955,
+    "en": "White Stained Glass",
+    "fa": "شيشه سفيد رنگ",
+    "id": "minecraft:white_stained_glass"
+  },
+  {
+    "row": 956,
+    "en": "White Stained Glass Pane",
+    "fa": "شيشه پنجره سفيد رنگ",
+    "id": "minecraft:white_stained_glass_pane"
+  },
+  {
+    "row": 957,
+    "en": "White Terracotta",
+    "fa": "سفال سفيد",
+    "id": "minecraft:white_terracotta"
+  },
+  {
+    "row": 958,
+    "en": "White Tulip",
+    "fa": "گل لاله سفيد",
+    "id": "minecraft:white_tulip"
+  },
+  {
+    "row": 959,
+    "en": "White Wool",
+    "fa": "پشم سفيد",
+    "id": "minecraft:white_wool"
+  },
+  {
+    "row": 960,
+    "en": "Wither Rose",
+    "fa": "گل ويدر",
+    "id": "minecraft:wither_rose"
+  },
+  {
+    "row": 961,
+    "en": "Wither Skeleton Skull",
+    "fa": "جمجمه اسکلت ویدر",
+    "id": "minecraft:wither_skeleton_skull"
+  },
+  {
+    "row": 962,
+    "en": "Yellow Banner",
+    "fa": "پرچم زرد",
+    "id": "minecraft:yellow_banner"
+  },
+  {
+    "row": 963,
+    "en": "Yellow Bed",
+    "fa": "تخت زرد",
+    "id": "minecraft:yellow_bed"
+  },
+  {
+    "row": 964,
+    "en": "Yellow Candle",
+    "fa": "شمع زرد",
+    "id": "minecraft:yellow_candle"
+  },
+  {
+    "row": 965,
+    "en": "Yellow Carpet",
+    "fa": "فرش زرد",
+    "id": "minecraft:yellow_carpet"
+  },
+  {
+    "row": 966,
+    "en": "Yellow Concrete",
+    "fa": "بتن زرد",
+    "id": "minecraft:yellow_concrete"
+  },
+  {
+    "row": 967,
+    "en": "Yellow Concrete Powder",
+    "fa": "پودر بتن زرد",
+    "id": "minecraft:yellow_concrete_powder"
+  },
+  {
+    "row": 968,
+    "en": "Yellow Glazed Terracotta",
+    "fa": "سفال لعاب داده شده زرد",
+    "id": "minecraft:yellow_glazed_terracotta"
+  },
+  {
+    "row": 969,
+    "en": "Yellow Shulker Box",
+    "fa": "جعبه زرد شالکر",
+    "id": "minecraft:yellow_shulker_box"
+  },
+  {
+    "row": 970,
+    "en": "Yellow Stained Glass",
+    "fa": "شيشه زرد رنگ",
+    "id": "minecraft:yellow_stained_glass"
+  },
+  {
+    "row": 971,
+    "en": "Yellow Stained Glass Pane",
+    "fa": "شيشه پنجره زرد رنگ",
+    "id": "minecraft:yellow_stained_glass_pane"
+  },
+  {
+    "row": 972,
+    "en": "Yellow Terracotta",
+    "fa": "سفال زرد",
+    "id": "minecraft:yellow_terracotta"
+  },
+  {
+    "row": 973,
+    "en": "Yellow Wool",
+    "fa": "پشم زرد",
+    "id": "minecraft:yellow_wool"
+  },
+  {
+    "row": 974,
+    "en": "Zombie Head",
+    "fa": "سر زامبی",
+    "id": "minecraft:zombie_head"
+  }
+]
