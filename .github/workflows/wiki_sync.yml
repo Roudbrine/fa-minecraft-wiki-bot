@@ -3,7 +3,7 @@ name: Daily FA Minecraft Wiki Sync
 on:
   schedule:
     # Run twice daily at 09:00 and 21:00 UTC
-    - cron: '0 9,21 * * *'
+    - cron: '17 9,21 * * *'
   workflow_dispatch:
     inputs:
       limit:
