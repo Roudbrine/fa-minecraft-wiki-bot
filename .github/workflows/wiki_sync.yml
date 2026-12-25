@@ -2,8 +2,9 @@ name: Daily FA Minecraft Wiki Sync
 
 on:
   schedule:
-    # Run twice daily at 09:00 and 21:00 UTC
-    - cron: '17 9,21 * * *'
+    # Run twice daily after quota reset (09:17 & 14:43 UTC)
+    - cron: '17 9 * * *'
+    - cron: '43 14 * * *'
   workflow_dispatch:
     inputs:
       limit:
