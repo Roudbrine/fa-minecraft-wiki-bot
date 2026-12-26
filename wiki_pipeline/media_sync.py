@@ -477,7 +477,11 @@ def upload_file_to_wiki(
             "action": "upload",
             "filename": filename,
             "comment": "",
-            "text": "[[Category:پرونده‌های همگام‌سازی‌شده]]",
+            "text": (
+                "== اجازه‌نامه ==\n"
+                "{{License Mojang}}\n"
+                "[[Category:پرونده‌های همگام‌سازی‌شده]]"
+            ),
             "ignorewarnings": "1",
             "format": "json",
             "token": token,
