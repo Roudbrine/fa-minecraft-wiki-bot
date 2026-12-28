@@ -27,8 +27,6 @@ SERIES_4_FALLBACK_MODELS: tuple[str, ...] = (
     "gemini-4-helium",
     "gemini-helium",
     "gemini-4-hydrogen",
-    "gemini-4-neon",
-    "gemini-4-carbon",
 )
 USER_AGENT = "MinecraftFaWikiPipeline/1.0 (MediaWiki Action API)"
 

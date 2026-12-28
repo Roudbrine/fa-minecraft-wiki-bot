@@ -337,10 +337,11 @@ def _match_glossary_hints(section_text: str, glossary_pairs: list[tuple[str, str
 
 
 def _extract_file_names(text: str) -> list[str]:
+    cleaned = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     names: list[str] = []
-    for m in _FILE_LINK_NAME_RE.finditer(text):
+    for m in _FILE_LINK_NAME_RE.finditer(cleaned):
         names.append(m.group(1).strip())
-    for g in _GALLERY_BLOCK_RE.finditer(text):
+    for g in _GALLERY_BLOCK_RE.finditer(cleaned):
         for raw_line in g.group(1).splitlines():
             line = raw_line.strip()
             if not line or line.startswith("<"):
@@ -385,11 +386,61 @@ def _extract_retry_delay_seconds(exc: Exception) -> float | None:
 
 def _is_daily_quota_error(exc: Exception) -> bool:
     msg = str(exc).lower()
-    return (
-        "generaterequestsperday" in msg
-        or "requests per day limit exceeded" in msg
-        or ("free_tier_requests" in msg and "limit: 0" in msg)
-    )
+    if "generaterequestsperday" in msg or "requests per day limit exceeded" in msg:
+        return True
+    if any(k in msg for k in ("429", "resource_exhausted", "free_tier")):
+        if re.search(r"\blimit\s*[:=]\s*0\b|['\"]quotavalue['\"]\s*[:=]\s*['\"]?0\b", msg):
+            return True
+    return False
+
+
+def _format_api_error(exc: Exception) -> str:
+    cls_name = type(exc).__name__
+    code = getattr(exc, "code", None)
+    status = str(getattr(exc, "status", "") or "").strip()
+    if code is None:
+        m = re.search(r"\b(429|500|502|503|504)\b", str(exc))
+        if m:
+            code = m.group(1)
+    if code and status:
+        return f"{cls_name}({code} {status})"
+    if code:
+        return f"{cls_name}({code})"
+    return cls_name
+
+
+def _is_server_or_timeout_error(exc: Exception) -> bool:
+    if isinstance(exc, (OSError, TimeoutError, ConnectionError)):
+        return True
+    if isinstance(exc, genai_errors.APIError):
+        code = getattr(exc, "code", None)
+        if code in {500, 502, 503, 504}:
+            return True
+        status = str(getattr(exc, "status", "") or "").upper()
+        if status in {"UNAVAILABLE", "INTERNAL", "DEADLINE_EXCEEDED"}:
+            return True
+    type_name = type(exc).__name__.lower()
+    if any(k in type_name for k in ("servererror", "timeout", "readerror", "connecterror", "protocolerror", "transport")):
+        return True
+    msg = str(exc).lower()
+    return any(k in msg for k in ("500", "502", "503", "504", "unavailable", "deadline_exceeded", "timed out", "timeout"))
+
+
+def _has_glued_token_line(text: str) -> bool:
+    """Detect missing newline after a locked placeholder before a new heading or bare gallery file.
+
+    Lines that are themselves valid headings (e.g. '=== Title __REF_001__ ===') are never flagged.
+    """
+    cleaned = re.sub(r"<!--.*?-->|<math\b[^>]*>.*?</math>|<nowiki\b[^>]*>.*?</nowiki>", "", text, flags=re.S | re.I)
+    standalone_h = re.compile(r"^\s*={2,6}[^=\n]+={2,6}\s*$")
+    glued_h = re.compile(r"__(?:REF|CODE|TPL|LOCK)_[A-Za-z0-9]+__[ \t]*={2,6}[^=\n]+={2,6}")
+    glued_f = re.compile(r"__(?:REF|CODE|TPL|LOCK)_[A-Za-z0-9]+__[ \t]*(?:File|Image|پرونده)\s*:", re.I)
+    for line in cleaned.splitlines():
+        if standalone_h.match(line):
+            continue
+        if glued_h.search(line) or glued_f.search(line):
+            return True
+    return False
 
 
 def _is_retryable_api_error(exc: Exception) -> bool:
@@ -439,7 +490,7 @@ class GeminiSectionWriter:
         glossary_path: Path = DEFAULT_GLOSSARY_PATH,
         fa_ir_path: Path = DEFAULT_FA_IR_PATH,
         en_us_path: Path = DEFAULT_EN_US_PATH,
-        request_timeout_ms: int = 120_000,
+        request_timeout_ms: int = 90_000,
         fallback_models: tuple[str, ...] = SERIES_4_FALLBACK_MODELS,
     ) -> None:
         if not api_key:
@@ -459,6 +510,7 @@ class GeminiSectionWriter:
         self._last_call_ts = 0.0
         self.api_calls = 0
         self._exhausted_models: set[str] = set()
+        self._model_cooldown_until: dict[str, float] = {}
 
     def _new_client(self) -> genai.Client:
         return genai.Client(
@@ -482,11 +534,17 @@ class GeminiSectionWriter:
             max_output_tokens=32768,
         )
 
-        models_to_try = tuple(
+        now = time.monotonic()
+        configured = tuple(
             m for m in (self.model, *self.fallback_models)
             if m not in self._exhausted_models
         ) or (self.model, *self.fallback_models)
+        healthy = tuple(m for m in configured if self._model_cooldown_until.get(m, 0.0) <= now)
+        cooled = tuple(m for m in configured if self._model_cooldown_until.get(m, 0.0) > now)
+        models_to_try = healthy + cooled
+
         for model_idx, active_model in enumerate(models_to_try):
+            server_failures = 0
             for attempt in range(self.max_retries):
                 self._respect_rate_limit()
                 try:
@@ -505,33 +563,51 @@ class GeminiSectionWriter:
                     text = (response.text or "").strip()
                     if not text:
                         raise RuntimeError("Gemini returned an empty response")
+                    self._model_cooldown_until.pop(active_model, None)
                     return _strip_code_fences(text)
                 except Exception as exc:
                     last_exc = exc
+                    err_label = _format_api_error(exc)
                     if _is_daily_quota_error(exc):
                         self._exhausted_models.add(active_model)
                         if model_idx + 1 < len(models_to_try):
                             print(
-                                f"  [Gemini daily quota] {active_model} reached daily limit; switching to {models_to_try[model_idx + 1]}",
+                                f"  [Gemini daily quota] {active_model} exhausted ({err_label}); switching to {models_to_try[model_idx + 1]}",
                                 flush=True,
                             )
                             break
                         raise
                     if not _is_retryable_api_error(exc):
                         raise
-                    if attempt + 1 >= self.max_retries:
+
+                    is_server_or_to = _is_server_or_timeout_error(exc)
+                    if is_server_or_to:
+                        server_failures += 1
+                        effective_limit = min(self.max_retries, 3) if model_idx + 1 < len(models_to_try) else self.max_retries
+                        retries_exhausted = server_failures >= effective_limit or (attempt + 1 >= self.max_retries)
+                    else:
+                        effective_limit = self.max_retries
+                        retries_exhausted = attempt + 1 >= self.max_retries
+
+                    if retries_exhausted:
                         if model_idx + 1 < len(models_to_try):
+                            if is_server_or_to:
+                                self._model_cooldown_until[active_model] = time.monotonic() + 600.0
                             print(
-                                f"  [Gemini fallback] {active_model} exhausted ({type(exc).__name__}); switching to {models_to_try[model_idx + 1]}",
+                                f"  [Gemini fallback] {active_model} exhausted ({err_label}); switching to {models_to_try[model_idx + 1]}",
                                 flush=True,
                             )
                             break
                         raise
-                    backoff = min(120.0, 5.0 * (2**attempt) + random.uniform(0.5, 2.0))
-                    server_wait = _extract_retry_delay_seconds(exc)
-                    wait = min(120.0, max(backoff, server_wait + 1.0)) if server_wait else backoff
+
+                    if is_server_or_to:
+                        wait = min(30.0, 4.0 * (2 ** (server_failures - 1)) + random.uniform(0.5, 1.5))
+                    else:
+                        backoff = min(60.0, 5.0 * (2**attempt) + random.uniform(0.5, 2.0))
+                        server_wait = _extract_retry_delay_seconds(exc)
+                        wait = min(60.0, max(backoff, server_wait + 1.0)) if server_wait else backoff
                     print(
-                        f"  [Gemini retry {attempt + 1}/{self.max_retries}] {type(exc).__name__} -> sleeping {wait:.1f}s",
+                        f"  [Gemini retry {attempt + 1}/{effective_limit}] {active_model} {err_label} -> sleeping {wait:.1f}s",
                         flush=True,
                     )
                     if not isinstance(exc, genai_errors.APIError):
@@ -579,8 +655,8 @@ class GeminiSectionWriter:
         if not re.search(r"\[\[(?:Category|رده):", src_section, re.I) and re.search(r"\[\[(?:Category|رده):", out_section, re.I):
             issues.append("Unexpected [[Category:...]] added to a middle section that has none in source")
 
-        if re.search(r"__REF_\d{3,}__[ \t]*(?:={2,6}|(?:File|Image|پرونده)\s*:)", out_section, re.I):
-            issues.append("Missing newline after __REF_XXX__ before heading or gallery file")
+        if _has_glued_token_line(out_section):
+            issues.append("Missing newline after locked token before heading or gallery file")
 
         blocked = find_blocked_domain_hits(out_section)
         if blocked:
@@ -680,6 +756,8 @@ class GeminiSectionWriter:
                 f"Return ONLY the corrected raw MediaWiki wikitext for this section."
             )
             out_chunk = self._call_model(repair_prompt)
+        else:
+            issues = self._validate_section(chunk_text, out_chunk, expected_tokens)
 
         return strip_blocked_links(out_chunk), attempts, issues
 

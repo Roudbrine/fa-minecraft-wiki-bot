@@ -133,6 +133,24 @@ def find_tokens(text: str) -> list[str]:
     return [f"__REF_{m.group(1)}__" for m in _REF_TOKEN_RE.finditer(text)]
 
 
+_STANDALONE_HEADING_RE = re.compile(r"^\s*={2,6}[^=\n]+={2,6}\s*$")
+_GLUED_HEADING_RE = re.compile(r"(__REF_\d{3,}__)[ \t]*(={2,6}[^=\n]+={2,6})")
+_GLUED_FILE_RE = re.compile(r"(__REF_\d{3,}__)[ \t]*((?:File|Image|پرونده)\s*:)", re.I)
+
+
+def _split_glued_ref_lines(text: str) -> str:
+    """Split headings or gallery File entries glued after __REF_XXX__ without breaking headings that cite refs."""
+    out_lines: list[str] = []
+    for line in text.splitlines():
+        if _STANDALONE_HEADING_RE.match(line):
+            out_lines.append(line)
+            continue
+        fixed = _GLUED_HEADING_RE.sub(r"\1\n\n\2", line)
+        fixed = _GLUED_FILE_RE.sub(r"\1\n\2", fixed)
+        out_lines.append(fixed)
+    return "\n".join(out_lines) + ("\n" if text.endswith("\n") else "")
+
+
 def restore_references(
     text: str,
     ref_map: dict[str, str],
@@ -148,8 +166,7 @@ def restore_references(
 
     normalized = _LOOSE_REF_TOKEN_RE.sub(_clean_token, text)
     # Prevent glued headings or gallery entries immediately after a ref token
-    normalized = re.sub(r"(__REF_\d{3,}__)[ \t]*(={2,6})", r"\1\n\n\2", normalized)
-    normalized = re.sub(r"(__REF_\d{3,}__)[ \t]*((?:File|Image|پرونده)\s*:)", r"\1\n\2", normalized, flags=re.I)
+    normalized = _split_glued_ref_lines(normalized)
 
     present_tokens = set(find_tokens(normalized))
     missing_tokens = [tok for tok in ref_map if tok not in present_tokens]

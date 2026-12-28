@@ -1,10 +1,10 @@
 name: Daily FA Minecraft Wiki Sync
 
 on:
-  schedule:
-    # Run twice daily after quota reset (09:17 & 14:43 UTC)
-    - cron: '17 9 * * *'
-    - cron: '43 14 * * *'
+  # Disabled: runs are now triggered via Google Apps Script.
+  # schedule:
+  #   - cron: '17 9 * * *'
+  #   - cron: '43 14 * * *'
   workflow_dispatch:
     inputs:
       limit:

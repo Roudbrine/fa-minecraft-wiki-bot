@@ -293,7 +293,11 @@ def run_qa_gate(
         failures.append(f"Level-2 heading (==) count mismatch: EN={en_h2}, FA={fa_h2}.")
     if en_all_h != fa_all_h:
         failures.append(f"Total heading (==..======) count mismatch: EN={en_all_h}, FA={fa_all_h}.")
-    if re.search(r"</ref>[ \t]*={2,6}", normalized_fa, re.I):
+    if any(
+        not re.match(r"^\s*={2,6}[^=\n]+={2,6}\s*$", ln)
+        and re.search(r"</ref>[ \t]*={2,6}[^=\n]+={2,6}", ln, re.I)
+        for ln in normalized_fa.splitlines()
+    ):
         failures.append("Heading glued onto the same line after </ref> tag.")
 
     unrestored = find_tokens(normalized_fa)
