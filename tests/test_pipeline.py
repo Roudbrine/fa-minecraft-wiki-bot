@@ -183,7 +183,7 @@ class Gemini4PolicyTests(unittest.TestCase):
         heavy_plan = [p for p in w.plan_section_requests(huge_single_section) if p["kind"] == "llm"]
         self.assertGreaterEqual(len(heavy_plan), 2)
 
-    def test_workflow_uses_gemini_4_only_and_keeps_schedule_disabled(self) -> None:
+    def test_workflow_uses_gemini_4_only_and_enables_schedules(self) -> None:
         yml = (PROJECT_ROOT / ".github" / "workflows" / "wiki_sync.yml").read_text(encoding="utf-8")
         active = [l for l in yml.splitlines() if l.strip() and not l.strip().startswith("#")]
         joined = "\n".join(active)
@@ -191,7 +191,9 @@ class Gemini4PolicyTests(unittest.TestCase):
         self.assertNotIn("gemini-3", joined.lower())
         self.assertNotIn("flash", joined.lower())
         self.assertNotIn("gemini-helium", joined)
-        self.assertNotIn("schedule:", joined)
+        self.assertIn("schedule:", joined)
+        self.assertIn("'45 8 * * *'", joined)
+        self.assertIn("'30 5 * * *'", joined)
         self.assertIn("workflow_dispatch:", joined)
 
 

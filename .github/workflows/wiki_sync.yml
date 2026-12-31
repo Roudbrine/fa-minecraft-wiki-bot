@@ -1,10 +1,9 @@
 name: Daily FA Minecraft Wiki Sync
 
 on:
-  # Disabled: runs are now triggered via Google Apps Script.
-  # schedule:
-  #   - cron: '17 9 * * *'
-  #   - cron: '43 14 * * *'
+  schedule:
+    - cron: '45 8 * * *'   # 12:15 Asia/Tehran (main post-reset run)
+    - cron: '30 5 * * *'   # 09:00 Asia/Tehran (morning top-up before reset)
   workflow_dispatch:
     inputs:
       limit:
