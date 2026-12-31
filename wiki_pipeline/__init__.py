@@ -1,6 +1,6 @@
 """Real LLM-backed MediaWiki translation and publishing pipeline."""
 
-from .config import PipelineConfig
+from .config import PipelineConfig, validate_gemini_4_plus_model
 from .fetcher import FetchedPage, fetch_english_wikitext, strip_blocked_links
 from .media_sync import MediaSyncReport, sync_article_media
 from .publisher import PipelineStateStore, WikiPublisher, to_arabic_variant
@@ -31,4 +31,5 @@ __all__ = [
     "strip_blocked_links",
     "sync_article_media",
     "to_arabic_variant",
+    "validate_gemini_4_plus_model",
 ]
