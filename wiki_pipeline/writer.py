@@ -614,7 +614,8 @@ class GeminiSectionWriter:
                         self.client = self._new_client()
                     time.sleep(wait)
 
-        raise RuntimeError(f"Gemini call failed after retries across {models_to_try}: {last_exc}")
+        err_summary = _format_api_error(last_exc) if last_exc is not None else "unknown error"
+        raise RuntimeError(f"Gemini call failed after retries across {models_to_try}: {err_summary}")
 
     @staticmethod
     def _validate_section(
